@@ -1,7 +1,40 @@
 // Registro degli aggiornamenti. Il primo elemento è il più recente. META.aggiornato alimenta il timbro "dati al" in alto.
 // Ogni voce ha titolo/punti/whatsapp in italiano, *_en in inglese e *_de in tedesco.
-window.META = {"aggiornato": "2026-10-20"};
+window.META = {"aggiornato": "2026-10-26"};
 window.AGGIORNAMENTI = [
+  {
+    "data": "2026-10-26",
+    "titolo": "Romania ha un governo, Svezia ancora in stallo, FrP e AfD ai massimi",
+    "punti": [
+      "Romania: il 20 ottobre il Parlamento ha dato la fiducia al governo di minoranza del diplomatico indipendente Luca Niculescu (280 sì, 58 no; ne servivano 233), con ministri PSD e indipendenti e l'appoggio esterno di PNL e UDMR per almeno sei mesi; AUR (35,9%) resta all'opposizione.",
+      "Svezia: il 26 ottobre la leader del Centro Thand Ringqvist ha constatato che non c'è maggioranza per un governo di centro e ha offerto di lasciar passare un monocolore socialdemocratico; restano tre voti sul premier prima di elezioni straordinarie.",
+      "Fiducia e voti: respinte le sfiducie contro Michal in Estonia (34 sì su 51 necessari, 19 ottobre) e contro Plenković in Croazia (55-79, 21 ottobre); Bulgaria al ballottaggio presidenziale il 1° novembre tra Iotova (34,8%) e Gyurov (32,0%); in Slovacchia la coalizione di Fico non vince alcun consiglio regionale (24 ottobre).",
+      "Sondaggi: FrP al record del 35,3% in Norvegia (Sentio), AfD al 30% (INSA), DF sale al 14,8% in Danimarca (Voxmeter), Vox al 19% (NC Report) a cinque settimane dal voto spagnolo, Le Pen tra il 33% e il 36% al primo turno; nel Regno Unito Labour 30%, Reform 22% (Opinium), in Olanda JA21 supera il PVV in Peil.nl.",
+      "Dossier: il 21 ottobre accordo provvisorio Consiglio-Parlamento sulla riserva di stabilità dell'ETS (soglia da 400 a 700 milioni di quote), e il Consiglio sblocca la posizione sull'omnibus digitale (GDPR, ePrivacy) e sull'omnibus imballaggi; Moldova con 4 cluster su 6 aperti; Costa avvia gli incontri bilaterali sul bilancio 2028-2034.",
+      "Scenari 2032 invariati: nessun cambio nelle coalizioni probabili; trend del DF a 'in crescita', di Reform UK e dei Perussuomalaiset a 'stabile'. Con il nuovo governo a guida PSD la Romania esce dal blocco di centrodestra nel simulatore del Consiglio (il voto Mercosur resta riprodotto)."
+    ],
+    "whatsapp": "Europa 2032, aggiornamento del 26 ottobre 2026. Romania: fiducia al governo di minoranza Niculescu (280-58). Svezia: fallito il tentativo di governo di centro. Bulgaria al ballottaggio Iotova-Gyurov il 1° novembre. Sondaggi: FrP record al 35,3% in Norvegia, AfD 30%, DF 14,8%, Vox 19% a cinque settimane dal voto. UE: accordo sulla riserva ETS e via libera del Consiglio all'omnibus digitale. Scenari al 2032 invariati. https://francescomattioni123.github.io/europa-2030/",
+    "titolo_en": "Romania gets a government, Sweden still deadlocked, FrP and AfD at their highs",
+    "punti_en": [
+      "Romania: on 20 October parliament passed a confidence vote in the minority government of independent diplomat Luca Niculescu (280 to 58; 233 needed), with PSD and independent ministers and outside support from the PNL and UDMR for at least six months; AUR (35.9%) remains in opposition.",
+      "Sweden: on 26 October Centre Party leader Thand Ringqvist concluded there is no majority for a centre government and offered to let a Social Democratic single-party government through; three prime-minister votes remain before an extraordinary election.",
+      "Confidence and votes: no-confidence motions failed against Michal in Estonia (34 yes, 51 needed, 19 October) and against Plenković in Croatia (55-79, 21 October); Bulgaria goes to a presidential run-off on 1 November between Iotova (34.8%) and Gyurov (32.0%); in Slovakia Fico's coalition wins no regional council (24 October).",
+      "Polls: FrP at a record 35.3% in Norway (Sentio), AfD at 30% (INSA), DF up to 14.8% in Denmark (Voxmeter), Vox at 19% (NC Report) five weeks before the Spanish election, Le Pen at 33-36% in the first round; in the UK Labour 30%, Reform 22% (Opinium), in the Netherlands JA21 overtakes the PVV in Peil.nl.",
+      "Files: on 21 October a provisional Council-Parliament deal on the ETS market stability reserve (threshold up from 400 to 700 million allowances), and the Council unblocked its position on the digital omnibus (GDPR, ePrivacy) and on the packaging omnibus; Moldova has 4 of 6 clusters open; Costa begins bilateral meetings on the 2028-2034 budget.",
+      "2032 scenarios unchanged: no change in the likely coalitions; DF trend to 'rising', Reform UK and the Finns Party to 'stable'. With the new PSD-led government Romania leaves the centre-right bloc in the Council simulator (the Mercosur vote is still reproduced)."
+    ],
+    "whatsapp_en": "Europa 2032, update of 26 October 2026. Romania: confidence vote for Niculescu's minority government (280-58). Sweden: the attempt at a centre government has failed. Bulgaria heads to an Iotova-Gyurov run-off on 1 November. Polls: FrP at a record 35.3% in Norway, AfD 30%, DF 14.8%, Vox 19% five weeks before the vote. EU: deal on the ETS reserve and Council green light for the digital omnibus. 2032 scenarios unchanged. https://francescomattioni123.github.io/europa-2030/",
+    "titolo_de": "Rumänien hat eine Regierung, Schweden weiter blockiert, FrP und AfD auf Höchstständen",
+    "punti_de": [
+      "Rumänien: Am 20. Oktober sprach das Parlament der Minderheitsregierung des parteilosen Diplomaten Luca Niculescu das Vertrauen aus (280 zu 58; 233 nötig), mit PSD- und parteilosen Ministern und Unterstützung von außen durch PNL und UDMR für mindestens sechs Monate; die AUR (35,9 %) bleibt in der Opposition.",
+      "Schweden: Am 26. Oktober stellte Zentrums-Chefin Thand Ringqvist fest, dass es keine Mehrheit für eine Regierung der Mitte gibt, und bot an, eine sozialdemokratische Alleinregierung passieren zu lassen; drei Abstimmungen über den Ministerpräsidenten bleiben vor einer außerordentlichen Wahl.",
+      "Vertrauen und Wahlen: Misstrauensanträge gegen Michal in Estland (34 Ja, 51 nötig, 19. Oktober) und gegen Plenković in Kroatien (55-79, 21. Oktober) gescheitert; Bulgarien geht am 1. November in die Präsidentschaftsstichwahl zwischen Iotova (34,8 %) und Gyurov (32,0 %); in der Slowakei gewinnt Ficos Koalition kein Regionalparlament (24. Oktober).",
+      "Umfragen: FrP mit Rekord von 35,3 % in Norwegen (Sentio), AfD bei 30 % (INSA), DF steigt in Dänemark auf 14,8 % (Voxmeter), Vox bei 19 % (NC Report) fünf Wochen vor der Wahl in Spanien, Le Pen im ersten Wahlgang bei 33-36 %; im Vereinigten Königreich Labour 30 %, Reform 22 % (Opinium), in den Niederlanden überholt JA21 bei Peil.nl die PVV.",
+      "Dossiers: Am 21. Oktober vorläufige Einigung von Rat und Parlament über die Marktstabilitätsreserve des ETS (Schwelle von 400 auf 700 Millionen Zertifikate), und der Rat gibt seine Position zum Digital-Omnibus (DSGVO, ePrivacy) und zum Verpackungs-Omnibus frei; Moldau hat 4 von 6 Clustern eröffnet; Costa beginnt bilaterale Treffen zum Haushalt 2028-2034.",
+      "Szenarien 2032 unverändert: keine Änderung bei den wahrscheinlichen Koalitionen; Trend der DF auf 'steigend', von Reform UK und den Finnen auf 'stabil'. Mit der neuen PSD-geführten Regierung verlässt Rumänien im Rats-Simulator den Mitte-rechts-Block (das Mercosur-Votum wird weiterhin reproduziert)."
+    ],
+    "whatsapp_de": "Europa 2032, Update vom 26. Oktober 2026. Rumänien: Vertrauen für die Minderheitsregierung Niculescu (280-58). Schweden: Versuch einer Regierung der Mitte gescheitert. Bulgarien: Stichwahl Iotova-Gyurov am 1. November. Umfragen: FrP mit Rekord von 35,3 % in Norwegen, AfD 30 %, DF 14,8 %, Vox 19 % fünf Wochen vor der Wahl. EU: Einigung zur ETS-Reserve und grünes Licht des Rates für den Digital-Omnibus. Szenarien 2032 unverändert. https://francescomattioni123.github.io/europa-2030/"
+  },
   {
     "data": "2026-10-20",
     "titolo": "Europa 2032 e GRP v3: fasi, tracker 2027-2032, esecuzione, costi",
