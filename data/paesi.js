@@ -1,5 +1,5 @@
 // popolazione: milioni, Eurostat 1 gennaio 2025 (arrotondata); ue: membro dell'Unione.
-// Dati politici per paese, aggiornati al 26 ottobre 2026. Fonti per paese nel campo "fonti".
+// Dati politici per paese, aggiornati al 3 novembre 2026. Fonti per paese nel campo "fonti".
 // scenario.coalizione = coalizione più probabile secondo i sondaggi (valutazione); scenario.trend = se la crescita della destra nazionalista continua.
 // I campi *_en e *_de sono le versioni inglese e tedesca dei testi (nome, note, nota, fonte, commento_coalizione): vanno aggiornati insieme a quelli italiani.
 // Lo scenario "primo nei sondaggi" è calcolato in pagina dal primo partito in sondaggi.partiti (override con scenario.primo).
@@ -42,7 +42,7 @@ window.PAESI = [
    "risultati": [
     {
      "partito": "FdI",
-     "pct": 26.0,
+     "pct": 26,
      "famiglia": "destra_nazionalista"
     },
     {
@@ -80,8 +80,8 @@ window.PAESI = [
    "note_de": "Reguläres Ende der Legislaturperiode (bis zum 22. Dezember 2027); eine Neuwahl im Frühjahr 2027 wird diskutiert."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "Supermedia AGI/YouTrend (sondaggi 8-21 ottobre, pubblicata 22 ottobre 2026)",
+   "data": "2026-11",
+   "fonte": "Supermedia AGI/YouTrend (sondaggi 15-28 ottobre, pubblicata 2 novembre 2026)",
    "partiti": [
     {
      "partito": "FdI",
@@ -90,44 +90,44 @@ window.PAESI = [
     },
     {
      "partito": "PD",
-     "pct": 20.3,
+     "pct": 20.2,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "M5S",
-     "pct": 12.1,
+     "pct": 11.9,
      "famiglia": "sinistra"
     },
     {
      "partito": "FI",
-     "pct": 7.3,
+     "pct": 7.4,
      "famiglia": "centrodestra"
     },
     {
-     "partito": "Futuro Nazionale",
-     "pct": 6.8,
-     "famiglia": "destra_nazionalista"
-    },
-    {
      "partito": "AVS",
-     "pct": 6.5,
+     "pct": 6.2,
      "famiglia": "sinistra"
     },
     {
      "partito": "Lega",
-     "pct": 5.6,
+     "pct": 6.1,
+     "famiglia": "destra_nazionalista"
+    },
+    {
+     "partito": "Futuro Nazionale",
+     "pct": 6.1,
      "famiglia": "destra_nazionalista"
     }
    ],
-   "fonte_en": "AGI/YouTrend Supermedia (polls 8-21 October, published 22 October 2026)",
-   "fonte_de": "AGI/YouTrend-Supermedia (Umfragen 8.-21. Oktober, veröffentlicht 22. Oktober 2026)"
+   "fonte_en": "AGI/YouTrend Supermedia (polls 15-28 October, published 2 November 2026)",
+   "fonte_de": "AGI/YouTrend-Supermedia (Umfragen 15.-28. Oktober, veröffentlicht 2. November 2026)"
   },
   "destra_principale": {
    "partito": "FdI",
    "leader": "Giorgia Meloni",
    "gruppo_pe": "ECR",
    "pct_sondaggio": 27.9,
-   "pct_ultime_elezioni": 26.0,
+   "pct_ultime_elezioni": 26,
    "trend": "stabile"
   },
   "scenario": {
@@ -142,7 +142,8 @@ window.PAESI = [
    "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election",
    "https://sondaggibidimedia.com/sondaggio-eumetra-7-ottobre-2026/",
    "https://www.stampaparlamento.it/2026/10/13/sondaggi-meloni-allunga-su-schlein-il-pd-scivola-verso-il-20-centrodestra-oltre-il-42/",
-   "https://www.secoloditalia.it/2026/10/sondaggi-regalo-per-meloni-nei-4-anni-di-governo-fdi-vola-al-279-e-resta-il-partito-preferito-dagli-italiani-crollano-m5s-e-vannacci/"
+   "https://www.secoloditalia.it/2026/10/sondaggi-regalo-per-meloni-nei-4-anni-di-governo-fdi-vola-al-279-e-resta-il-partito-preferito-dagli-italiani-crollano-m5s-e-vannacci/",
+   "https://www.youtrend.it/2026/11/02/supermedia-youtrend-agi-fdi-sale-al-279-cala-futuro-nazionale/"
   ],
   "popolazione": 58.9,
   "ue": true,
@@ -174,9 +175,9 @@ window.PAESI = [
    "dal": "2025-10",
    "tipo": "minoranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Governo Lecornu II (dal 10 ottobre 2025), di minoranza, sopravvive grazie alla non-censura del PS e ha usato il 49.3 per il bilancio 2026. Il bilancio 2027 è in aula dal 13 ottobre 2026: la mozione di rigetto del PS è stata respinta 149-236 perché il RN non l'ha votata; il PS minaccia la censura se il testo non cambia, LFI la voterà in caso di 49.3. Il voto sulla parte entrate, previsto il 20 ottobre, è slittato al 3 novembre (esaminati 15 articoli su 58), quello sull'intero bilancio resta il 17 novembre; LFI, RN, PS e Verdi minacciano la censura. Nei sondaggi presidenziali del 19-22 ottobre Le Pen è tra il 33% e il 36% al primo turno (Ipsos 33,5%, OpinionWay 36%).",
-   "note_en": "The Lecornu II minority government (since 10 October 2025) survives thanks to the PS not voting censure and used article 49.3 for the 2026 budget. The 2027 budget has been on the floor since 13 October 2026: the PS motion to reject it was defeated 149-236 because the RN did not back it; the PS threatens censure if the text does not change, LFI will vote it if 49.3 is used. The vote on the revenue part, due on 20 October, has slipped to 3 November (15 of 58 articles examined), while the vote on the whole budget stays on 17 November; LFI, RN, PS and the Greens are threatening censure. In the presidential polls of 19-22 October Le Pen stands at 33-36% in the first round (Ipsos 33.5%, OpinionWay 36%).",
-   "note_de": "Die Minderheitsregierung Lecornu II (seit 10. Oktober 2025) überlebt dank des Verzichts der PS auf ein Misstrauensvotum und hat für den Haushalt 2026 den Artikel 49.3 genutzt. Der Haushalt 2027 wird seit dem 13. Oktober 2026 im Plenum beraten: Der Ablehnungsantrag der PS scheiterte mit 149 zu 236, weil der RN ihn nicht mittrug; die PS droht mit einem Misstrauensvotum, falls sich der Text nicht ändert, LFI würde es bei einem 49.3 unterstützen. Die Abstimmung über den Einnahmenteil, vorgesehen für den 20. Oktober, wurde auf den 3. November verschoben (15 von 58 Artikeln beraten), die über den gesamten Haushalt bleibt am 17. November; LFI, RN, PS und Grüne drohen mit einem Misstrauensvotum. In den Präsidentschaftsumfragen vom 19.-22. Oktober liegt Le Pen im ersten Wahlgang zwischen 33% und 36% (Ipsos 33,5%, OpinionWay 36%)."
+   "note": "Governo Lecornu II (dal 10 ottobre 2025), di minoranza, sopravvive grazie alla non-censura del PS e ha usato il 49.3 per il bilancio 2026. Il bilancio 2027 è in aula dal 13 ottobre 2026: la mozione di rigetto del PS è stata respinta 149-236 perché il RN non l'ha votata; il PS minaccia la censura se il testo non cambia, LFI la voterà in caso di 49.3. Il voto solenne sulla parte entrate, già slittato dal 20 ottobre al 3 novembre, è stato rinviato di nuovo senza data perché restavano 758 emendamenti (oltre 3.000 depositati, 322 approvati spesso contro il governo); la prima lettura deve chiudersi entro il 17 novembre e il ricorso al 49.3 è dato per probabile, con il PS pronto alla censura se il testo non cambia, LFI pronta a presentarla e il RN ago della bilancia. Nei sondaggi presidenziali del 19-22 ottobre Le Pen è tra il 33% e il 36% al primo turno (Ipsos 33,5%, OpinionWay 36%).",
+   "note_en": "The Lecornu II minority government (since 10 October 2025) survives thanks to the PS not voting censure and used article 49.3 for the 2026 budget. The 2027 budget has been on the floor since 13 October 2026: the PS motion to reject it was defeated 149-236 because the RN did not back it; the PS threatens censure if the text does not change, LFI will vote it if 49.3 is used. The formal vote on the revenue part, already moved from 20 October to 3 November, has been postponed again with no new date because 758 amendments were still pending (over 3,000 tabled, 322 adopted, often against the government); the first reading must end by 17 November and use of 49.3 is widely expected, with the PS ready to censure if the text does not change, LFI ready to table a motion and the RN holding the balance. In the presidential polls of 19-22 October Le Pen stands at 33-36% in the first round (Ipsos 33.5%, OpinionWay 36%).",
+   "note_de": "Die Minderheitsregierung Lecornu II (seit 10. Oktober 2025) überlebt dank des Verzichts der PS auf ein Misstrauensvotum und hat für den Haushalt 2026 den Artikel 49.3 genutzt. Der Haushalt 2027 wird seit dem 13. Oktober 2026 im Plenum beraten: Der Ablehnungsantrag der PS scheiterte mit 149 zu 236, weil der RN ihn nicht mittrug; die PS droht mit einem Misstrauensvotum, falls sich der Text nicht ändert, LFI würde es bei einem 49.3 unterstützen. Die feierliche Abstimmung über den Einnahmenteil, bereits vom 20. Oktober auf den 3. November verschoben, wurde erneut ohne neuen Termin vertagt, weil noch 758 Änderungsanträge offen waren (über 3.000 eingereicht, 322 angenommen, oft gegen die Regierung); die erste Lesung muss bis zum 17. November abgeschlossen sein, ein 49.3 gilt als wahrscheinlich, die PS droht mit einem Misstrauensvotum, falls sich der Text nicht ändert, LFI will eines einbringen, und der RN gibt den Ausschlag. In den Präsidentschaftsumfragen vom 19.-22. Oktober liegt Le Pen im ersten Wahlgang zwischen 33% und 36% (Ipsos 33,5%, OpinionWay 36%)."
   },
   "ultime_elezioni": {
    "data": "2024-07",
@@ -188,12 +189,12 @@ window.PAESI = [
     },
     {
      "partito": "NFP",
-     "pct": 28.0,
+     "pct": 28,
      "famiglia": "sinistra"
     },
     {
      "partito": "Ensemble",
-     "pct": 20.0,
+     "pct": 20,
      "famiglia": "centro"
     },
     {
@@ -203,7 +204,7 @@ window.PAESI = [
     },
     {
      "partito": "UXD (alleati RN)",
-     "pct": 4.0,
+     "pct": 4,
      "famiglia": "destra_nazionalista"
     },
     {
@@ -226,27 +227,27 @@ window.PAESI = [
    "partiti": [
     {
      "partito": "RN",
-     "pct": 35.0,
+     "pct": 35,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "NFP (LFI/PS/EELV)",
-     "pct": 24.0,
+     "pct": 24,
      "famiglia": "sinistra"
     },
     {
      "partito": "Ensemble",
-     "pct": 14.0,
+     "pct": 14,
      "famiglia": "centro"
     },
     {
      "partito": "LR",
-     "pct": 12.0,
+     "pct": 12,
      "famiglia": "centrodestra"
     },
     {
      "partito": "Reconquête",
-     "pct": 4.0,
+     "pct": 4,
      "famiglia": "destra_nazionalista"
     }
    ],
@@ -257,7 +258,7 @@ window.PAESI = [
    "partito": "RN",
    "leader": "Marine Le Pen / Jordan Bardella",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 35.0,
+   "pct_sondaggio": 35,
    "pct_ultime_elezioni": 29.3,
    "trend": "in_crescita"
   },
@@ -273,7 +274,8 @@ window.PAESI = [
    "https://politpro.eu/en/france",
    "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II",
    "https://www.rts.ch/info/monde/2026/article/condamnee-en-appel-marine-le-pen-pourra-se-presenter-en-2027-29296439.html",
-   "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+   "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines",
+   "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-sebastien-lecornu-face-au-defi-de-trouver-une-majorite-a-l-assemblee_8171324.html"
   ],
   "capo_stato": {
    "nome": "Emmanuel Macron",
@@ -310,9 +312,9 @@ window.PAESI = [
    "dal": "2025-05",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Grande coalizione nero-rossa molto impopolare (circa 89% di insoddisfatti nel DeutschlandTrend di ottobre 2026) e logorata da liti su sanità, fisco e pensioni. Il 12 ottobre 2026 la ministra del Lavoro e co-presidente SPD Bärbel Bas si è dimessa da entrambe le cariche citando un lutto e gli attacchi della Union; le succede Alexander Schweitzer al ministero, mentre la SPD sceglierà il nuovo co-leader a un congresso tra dicembre e gennaio. Merz esclude elezioni anticipate. L'AfD, al 29-30% in INSA e al 26% in Forsa, ha superato stabilmente la Union.",
-   "note_en": "The black-red grand coalition is deeply unpopular (about 89% dissatisfied in the October 2026 DeutschlandTrend) and worn down by rows over health, tax and pensions. On 12 October 2026 Labour Minister and SPD co-leader Bärbel Bas resigned from both posts, citing a bereavement and attacks from the Union; Alexander Schweitzer takes over the ministry, while the SPD will pick a new co-leader at a congress in December or January. Merz rules out a snap election. The AfD, at 29-30% with INSA and 26% with Forsa, has consistently overtaken the Union.",
-   "note_de": "Die schwarz-rote Große Koalition ist sehr unbeliebt (rund 89% Unzufriedene im DeutschlandTrend vom Oktober 2026) und von Streit über Gesundheit, Steuern und Rente zermürbt. Am 12. Oktober 2026 ist Arbeitsministerin und SPD-Co-Vorsitzende Bärbel Bas unter Verweis auf einen Trauerfall und Angriffe aus der Union von beiden Ämtern zurückgetreten; Alexander Schweitzer übernimmt das Ministerium, die SPD wählt auf einem Parteitag im Dezember oder Januar eine neue Doppelspitze. Merz schließt Neuwahlen aus. Die AfD, bei 29-30% (INSA) und 26% (Forsa), liegt stabil vor der Union."
+   "note": "Grande coalizione nero-rossa molto impopolare (circa 89% di insoddisfatti nel DeutschlandTrend di ottobre 2026) e logorata da liti su sanità, fisco e pensioni. Il 12 ottobre 2026 la ministra del Lavoro e co-presidente SPD Bärbel Bas si è dimessa da entrambe le cariche citando un lutto e gli attacchi della Union; le succede Alexander Schweitzer al ministero, mentre la SPD sceglierà il nuovo co-leader a un congresso tra dicembre e gennaio. Merz esclude elezioni anticipate. L'AfD, al 29% in INSA (26-30 ottobre) e al 27% in Forsa, resta stabilmente davanti alla Union. Il 2 novembre, in un'intervista alla ARD, Bas ha accusato Merz di non aver fermato la campagna della Union contro di lei e ha avvertito che la coalizione non può funzionare se i partner non cambiano atteggiamento.",
+   "note_en": "The black-red grand coalition is deeply unpopular (about 89% dissatisfied in the October 2026 DeutschlandTrend) and worn down by rows over health, tax and pensions. On 12 October 2026 Labour Minister and SPD co-leader Bärbel Bas resigned from both posts, citing a bereavement and attacks from the Union; Alexander Schweitzer takes over the ministry, while the SPD will pick a new co-leader at a congress in December or January. Merz rules out a snap election. The AfD, at 29% with INSA (26-30 October) and 27% with Forsa, stays consistently ahead of the Union. On 2 November, in an ARD interview, Bas accused Merz of failing to stop the Union's campaign against her and warned that the coalition cannot work unless the partners change their attitude.",
+   "note_de": "Die schwarz-rote Große Koalition ist sehr unbeliebt (rund 89% Unzufriedene im DeutschlandTrend vom Oktober 2026) und von Streit über Gesundheit, Steuern und Rente zermürbt. Am 12. Oktober 2026 ist Arbeitsministerin und SPD-Co-Vorsitzende Bärbel Bas unter Verweis auf einen Trauerfall und Angriffe aus der Union von beiden Ämtern zurückgetreten; Alexander Schweitzer übernimmt das Ministerium, die SPD wählt auf einem Parteitag im Dezember oder Januar eine neue Doppelspitze. Merz schließt Neuwahlen aus. Die AfD, bei 29% (INSA, 26.-30. Oktober) und 27% (Forsa), liegt stabil vor der Union. Am 2. November warf Bas Merz in einem ARD-Interview vor, die Kampagne der Union gegen sie nicht gestoppt zu haben, und warnte, die Koalition könne nicht funktionieren, wenn die Partner nicht umdenken."
   },
   "ultime_elezioni": {
    "data": "2025-02",
@@ -344,7 +346,7 @@ window.PAESI = [
     },
     {
      "partito": "BSW",
-     "pct": 5.0,
+     "pct": 5,
      "famiglia": "sinistra"
     }
    ]
@@ -358,25 +360,25 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "INSA (19-23 ottobre 2026)",
+   "fonte": "INSA (26-30 ottobre 2026)",
    "partiti": [
     {
      "partito": "AfD",
-     "pct": 30,
+     "pct": 29,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "CDU/CSU",
-     "pct": 19,
+     "pct": 20,
      "famiglia": "centrodestra"
     },
     {
-     "partito": "SPD",
-     "pct": 14.0,
+     "partito": "Grüne",
+     "pct": 15,
      "famiglia": "centrosinistra"
     },
     {
-     "partito": "Grüne",
+     "partito": "SPD",
      "pct": 14,
      "famiglia": "centrosinistra"
     },
@@ -387,7 +389,7 @@ window.PAESI = [
     },
     {
      "partito": "FDP",
-     "pct": 4.0,
+     "pct": 5,
      "famiglia": "centro"
     },
     {
@@ -396,14 +398,14 @@ window.PAESI = [
      "famiglia": "sinistra"
     }
    ],
-   "fonte_en": "INSA (19-23 October 2026)",
-   "fonte_de": "INSA (19.-23. Oktober 2026)"
+   "fonte_en": "INSA (26-30 October 2026)",
+   "fonte_de": "INSA (26.-30. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "AfD",
    "leader": "Alice Weidel",
    "gruppo_pe": "ESN",
-   "pct_sondaggio": 30,
+   "pct_sondaggio": 29,
    "pct_ultime_elezioni": 20.8,
    "trend": "stabile"
   },
@@ -418,7 +420,8 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_German_federal_election",
    "https://dawum.de/Bundestag/INSA/",
-   "https://www.finanznachrichten.de/nachrichten-2026-10/69733921-ard-deutschlandtrend-afd-weiter-in-der-sonntagsfrage-deutlich-vor-der-union-007.htm"
+   "https://www.finanznachrichten.de/nachrichten-2026-10/69733921-ard-deutschlandtrend-afd-weiter-in-der-sonntagsfrage-deutlich-vor-der-union-007.htm",
+   "https://dawum.de/Bundestag/"
   ],
   "anticipate": {
    "data": "2028-03",
@@ -452,9 +455,9 @@ window.PAESI = [
    "dal": "2023-11",
    "tipo": "minoranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Dopo la rottura con Junts (ottobre 2025) e la bocciatura dei decreti sulla casa, Sánchez ha sciolto le Cortes il 5 ottobre 2026 e convocato elezioni anticipate per il 29 novembre 2026; il governo resta in carica fino all'insediamento del successivo. La precampagna è iniziata l'11 ottobre: Abascal pone a Feijóo tre condizioni per un patto (priorità nazionale, 'remigrazione', riduzione delle tasse), mentre Vox tocca il 19,5% in Sigma Dos, il suo massimo.",
-   "note_en": "After the break with Junts (October 2025) and the defeat of the housing decrees, Sánchez dissolved the Cortes on 5 October 2026 and called a snap election for 29 November 2026; the government stays in office until the next one is sworn in. The pre-campaign began on 11 October: Abascal sets Feijóo three conditions for a pact (national priority, 'remigration', tax cuts), while Vox reaches 19.5% with Sigma Dos, its record.",
-   "note_de": "Nach dem Bruch mit Junts (Oktober 2025) und dem Scheitern der Wohnungsdekrete hat Sánchez die Cortes am 5. Oktober 2026 aufgelöst und Neuwahlen für den 29. November 2026 angesetzt; die Regierung bleibt bis zur Vereidigung der nächsten im Amt. Der Vorwahlkampf begann am 11. Oktober: Abascal stellt Feijóo drei Bedingungen für einen Pakt (nationale Priorität, 'Remigration', Steuersenkungen), während Vox bei Sigma Dos mit 19,5% seinen Höchstwert erreicht."
+   "note": "Dopo la rottura con Junts (ottobre 2025) e la bocciatura dei decreti sulla casa, Sánchez ha sciolto le Cortes il 5 ottobre 2026 e convocato elezioni anticipate per il 29 novembre 2026; il governo resta in carica fino all'insediamento del successivo. La precampagna è iniziata l'11 ottobre: Abascal pone a Feijóo tre condizioni per un patto (priorità nazionale, 'remigrazione', riduzione delle tasse), mentre Vox tocca il 19,5% in Sigma Dos, il suo massimo. Il 28 ottobre lo scontro tra due treni ad alta velocità a Urda (Toledo) ha causato oltre 60 morti e PP, PSOE e governo hanno sospeso la campagna; il faccia a faccia Sánchez-Feijóo è fissato al 16 novembre su Mediaset. Negli ultimi sondaggi il PP è al 31-33% e Vox al 19-20%.",
+   "note_en": "After the break with Junts (October 2025) and the defeat of the housing decrees, Sánchez dissolved the Cortes on 5 October 2026 and called a snap election for 29 November 2026; the government stays in office until the next one is sworn in. The pre-campaign began on 11 October: Abascal sets Feijóo three conditions for a pact (national priority, 'remigration', tax cuts), while Vox reaches 19.5% with Sigma Dos, its record. On 28 October a collision between two high-speed trains at Urda (Toledo) killed more than 60 people and the PP, PSOE and the government suspended campaigning; the Sánchez-Feijóo head-to-head is set for 16 November on Mediaset. In the latest polls the PP stands at 31-33% and Vox at 19-20%.",
+   "note_de": "Nach dem Bruch mit Junts (Oktober 2025) und dem Scheitern der Wohnungsdekrete hat Sánchez die Cortes am 5. Oktober 2026 aufgelöst und Neuwahlen für den 29. November 2026 angesetzt; die Regierung bleibt bis zur Vereidigung der nächsten im Amt. Der Vorwahlkampf begann am 11. Oktober: Abascal stellt Feijóo drei Bedingungen für einen Pakt (nationale Priorität, 'Remigration', Steuersenkungen), während Vox bei Sigma Dos mit 19,5% seinen Höchstwert erreicht. Am 28. Oktober forderte der Zusammenstoß zweier Hochgeschwindigkeitszüge bei Urda (Toledo) mehr als 60 Tote, PP, PSOE und Regierung setzten den Wahlkampf aus; das TV-Duell Sánchez-Feijóo ist für den 16. November bei Mediaset angesetzt. In den jüngsten Umfragen liegt die PP bei 31-33% und Vox bei 19-20%."
   },
   "ultime_elezioni": {
    "data": "2023-07",
@@ -500,52 +503,52 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "NC Report per La Razón (22-24 ottobre 2026)",
+   "fonte": "Sigma Dos per El Mundo (29-30 ottobre 2026)",
    "partiti": [
     {
      "partito": "PP",
-     "pct": 33.1,
+     "pct": 31.1,
      "famiglia": "centrodestra"
     },
     {
      "partito": "PSOE",
-     "pct": 25.8,
+     "pct": 24.6,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "Vox",
-     "pct": 19,
+     "pct": 19.3,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Sumar/FA",
-     "pct": 6.6,
-     "famiglia": "sinistra"
-    },
-    {
-     "partito": "Podemos",
-     "pct": 2.6,
+     "pct": 7.5,
      "famiglia": "sinistra"
     },
     {
      "partito": "ERC",
-     "pct": 2,
+     "pct": 3,
      "famiglia": "centrosinistra"
     },
     {
+     "partito": "Podemos",
+     "pct": 1.9,
+     "famiglia": "sinistra"
+    },
+    {
      "partito": "Junts",
-     "pct": 1.8,
+     "pct": 1.1,
      "famiglia": "centrodestra"
     }
    ],
-   "fonte_en": "NC Report for La Razón (22-24 October 2026)",
-   "fonte_de": "NC Report für La Razón (22.-24. Oktober 2026)"
+   "fonte_en": "Sigma Dos for El Mundo (29-30 October 2026)",
+   "fonte_de": "Sigma Dos für El Mundo (29.-30. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "Vox",
    "leader": "Santiago Abascal",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 19,
+   "pct_sondaggio": 19.3,
    "pct_ultime_elezioni": 12.4,
    "trend": "in_crescita"
   },
@@ -635,23 +638,28 @@ window.PAESI = [
    "note_de": "Gesetzliche Frist 15. August 2029; Burnham verfügt über eine breite Mehrheit und hat keine Neuwahl angekündigt."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "Opinium per The Observer (21-23 ottobre 2026)",
+   "data": "2026-11",
+   "fonte": "YouGov (1-2 novembre 2026)",
    "partiti": [
     {
      "partito": "Labour",
-     "pct": 30,
+     "pct": 26,
      "famiglia": "centrosinistra"
     },
     {
+     "partito": "Conservative",
+     "pct": 24,
+     "famiglia": "centrodestra"
+    },
+    {
      "partito": "Reform UK",
-     "pct": 22,
+     "pct": 21,
      "famiglia": "destra_nazionalista"
     },
     {
-     "partito": "Conservative",
-     "pct": 20,
-     "famiglia": "centrodestra"
+     "partito": "Lib Dem",
+     "pct": 11,
+     "famiglia": "centro"
     },
     {
      "partito": "Green",
@@ -659,24 +667,19 @@ window.PAESI = [
      "famiglia": "centrosinistra"
     },
     {
-     "partito": "Lib Dem",
-     "pct": 9,
-     "famiglia": "centro"
-    },
-    {
      "partito": "SNP",
-     "pct": 3.0,
+     "pct": 3,
      "famiglia": "centrosinistra"
     }
    ],
-   "fonte_en": "Opinium for The Observer (21-23 October 2026)",
-   "fonte_de": "Opinium für The Observer (21.-23. Oktober 2026)"
+   "fonte_en": "YouGov (1-2 November 2026)",
+   "fonte_de": "YouGov (1.-2. November 2026)"
   },
   "destra_principale": {
    "partito": "Reform UK",
    "leader": "Nigel Farage",
    "gruppo_pe": "n/a",
-   "pct_sondaggio": 22,
+   "pct_sondaggio": 21,
    "pct_ultime_elezioni": 14.3,
    "trend": "stabile"
   },
@@ -684,10 +687,10 @@ window.PAESI = [
    "trend": "destra_nazionalista",
    "status_quo": "centrosinistra",
    "coalizione": "destra_nazionalista",
-   "commento_coalizione": "Assunzione editoriale della piattaforma: Reform UK vince le elezioni del 2029. Nei sondaggi di fine ottobre 2026 Reform oscilla tra il 20% e il 24% (Opinium: Labour 30%, Reform 22%, Tory 20%), dopo aver guidato per oltre un anno sopra il 30%: qui si assume che torni a quei livelli e che il maggioritario trasformi il plateau in una maggioranza di seggi per Farage.",
+   "commento_coalizione": "Assunzione editoriale della piattaforma: Reform UK vince le elezioni del 2029. Nei sondaggi di inizio novembre 2026 Reform oscilla tra il 21% e il 25% (YouGov 1-2 novembre: Labour 26%, Tory 24%, Reform 21%; Deltapoll: Labour 30%, Reform 25%), dopo aver guidato per oltre un anno sopra il 30%: qui si assume che torni a quei livelli e che il maggioritario trasformi il plateau in una maggioranza di seggi per Farage.",
    "primo": "destra_nazionalista",
-   "commento_coalizione_en": "Editorial assumption of the platform: Reform UK wins the 2029 election. In the late-October 2026 polls Reform ranges between 20% and 24% (Opinium: Labour 30%, Reform 22%, Tories 20%), after leading for over a year above 30%: the assumption here is that it returns to those levels and that first-past-the-post turns the plateau into a majority of seats for Farage.",
-   "commento_coalizione_de": "Redaktionelle Annahme der Plattform: Reform UK gewinnt die Wahl 2029. In den Umfragen von Ende Oktober 2026 schwankt Reform zwischen 20% und 24% (Opinium: Labour 30%, Reform 22%, Tories 20%), nachdem die Partei über ein Jahr lang mit mehr als 30% geführt hatte: Hier wird angenommen, dass sie zu diesen Werten zurückkehrt und das Mehrheitswahlrecht das Plateau in eine Sitzmehrheit für Farage verwandelt."
+   "commento_coalizione_en": "Editorial assumption of the platform: Reform UK wins the 2029 election. In the early-November 2026 polls Reform ranges between 21% and 25% (YouGov 1-2 November: Labour 26%, Tories 24%, Reform 21%; Deltapoll: Labour 30%, Reform 25%), after leading for over a year above 30%: the assumption here is that it returns to those levels and that first-past-the-post turns the plateau into a majority of seats for Farage.",
+   "commento_coalizione_de": "Redaktionelle Annahme der Plattform: Reform UK gewinnt die Wahl 2029. In den Umfragen von Anfang November 2026 schwankt Reform zwischen 21% und 25% (YouGov 1.-2. November: Labour 26%, Tories 24%, Reform 21%; Deltapoll: Labour 30%, Reform 25%), nachdem die Partei über ein Jahr lang mit mehr als 30% geführt hatte: Hier wird angenommen, dass sie zu diesen Werten zurückkehrt und das Mehrheitswahlrecht das Plateau in eine Sitzmehrheit für Farage verwandelt."
   },
   "fonti": [
    "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
@@ -724,9 +727,9 @@ window.PAESI = [
    "dal": "2026-02",
    "tipo": "minoranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Primo gabinetto di minoranza dal 1945 (66 seggi su 150), insediato il 23 febbraio 2026 dopo quattro mesi di formazione; cerca maggioranze variabili (PRO su clima/azoto, JA21 su migrazione). Nel sondaggio Ipsos I&O del 14 ottobre 2026 la coalizione vale 43-44 seggi, con D66 e VVD a -5 ciascuna e JA21 a 18 seggi, appaiata al PVV. Il nodo è il pacchetto fiscale 2027, senza maggioranza: voto alla Camera il 12 novembre, il governo ha invitato a negoziare sette partiti d'opposizione (PRO, JA21, BBB, SGP, CU, 50PLUS e Volt), escludendo PVV e FvD. Nel Peil.nl del 23 ottobre la coalizione scende a 39 seggi e JA21 (20) supera il PVV (19).",
-   "note_en": "First minority cabinet since 1945 (66 of 150 seats), sworn in on 23 February 2026 after four months of formation; it seeks shifting majorities (PRO on climate/nitrogen, JA21 on migration). In the Ipsos I&O poll of 14 October 2026 the coalition is worth 43-44 seats, with D66 and VVD down 5 each and JA21 at 18 seats, level with the PVV. The crux is the 2027 tax package, which lacks a majority: a Lower House vote on 12 November, with the government has invited seven opposition parties to negotiate (PRO, JA21, BBB, SGP, CU, 50PLUS and Volt), leaving out PVV and FvD. In the Peil.nl poll of 23 October the coalition falls to 39 seats and JA21 (20) overtakes the PVV (19).",
-   "note_de": "Erstes Minderheitskabinett seit 1945 (66 von 150 Sitzen), am 23. Februar 2026 nach vier Monaten Regierungsbildung vereidigt; es sucht wechselnde Mehrheiten (PRO bei Klima/Stickstoff, JA21 bei Migration). In der Ipsos-I&O-Umfrage vom 14. Oktober 2026 kommt die Koalition auf 43-44 Sitze, D66 und VVD verlieren je 5, JA21 liegt mit 18 Sitzen gleichauf mit der PVV. Knackpunkt ist das Steuerpaket 2027 ohne Mehrheit: Abstimmung in der Zweiten Kammer am 12. November, die Regierung hat sieben Oppositionsparteien zu Verhandlungen eingeladen (PRO, JA21, BBB, SGP, CU, 50PLUS und Volt), ohne PVV und FvD. In der Peil.nl-Umfrage vom 23. Oktober fällt die Koalition auf 39 Sitze, und JA21 (20) überholt die PVV (19)."
+   "note": "Primo gabinetto di minoranza dal 1945 (66 seggi su 150), insediato il 23 febbraio 2026 dopo quattro mesi di formazione; cerca maggioranze variabili (PRO su clima/azoto, JA21 su migrazione). Nel sondaggio Ipsos I&O del 14 ottobre 2026 la coalizione vale 43-44 seggi, con D66 e VVD a -5 ciascuna e JA21 a 18 seggi, appaiata al PVV. Il nodo è il pacchetto fiscale 2027, senza maggioranza: il 31 ottobre i colloqui con sette partiti d'opposizione (PVV e FvD esclusi) si sono chiusi senza accordo, con JA21, SGP e BBB che chiedevano concessioni su asilo, azoto e aborto respinte da D66 e CDA; il 3 novembre il governo ha approvato le modifiche concordate da D66, VVD e CDA (abolito il 'contributo per la libertà' da 347 milioni, 1,5 miliardi per il potere d'acquisto, riforma del Box 3 rinviata al 2029). Dibattito il 4 novembre, voto alla Camera il 12 novembre, maggioranza ancora incerta. Nel Peil.nl del 23 ottobre la coalizione scende a 39 seggi e JA21 (20) supera il PVV (19).",
+   "note_en": "First minority cabinet since 1945 (66 of 150 seats), sworn in on 23 February 2026 after four months of formation; it seeks shifting majorities (PRO on climate/nitrogen, JA21 on migration). In the Ipsos I&O poll of 14 October 2026 the coalition is worth 43-44 seats, with D66 and VVD down 5 each and JA21 at 18 seats, level with the PVV. The crux is the 2027 tax package, which lacks a majority: on 31 October talks with seven opposition parties (PVV and FvD excluded) ended without a deal, with JA21, SGP and BBB demanding concessions on asylum, nitrogen and abortion that D66 and CDA rejected; on 3 November the cabinet approved changes agreed by D66, VVD and CDA (the EUR 347 million 'freedom contribution' scrapped, EUR 1.5 billion for purchasing power, Box 3 reform delayed to 2029). Debate on 4 November, Lower House vote on 12 November, majority still uncertain. In the Peil.nl poll of 23 October the coalition falls to 39 seats and JA21 (20) overtakes the PVV (19).",
+   "note_de": "Erstes Minderheitskabinett seit 1945 (66 von 150 Sitzen), am 23. Februar 2026 nach vier Monaten Regierungsbildung vereidigt; es sucht wechselnde Mehrheiten (PRO bei Klima/Stickstoff, JA21 bei Migration). In der Ipsos-I&O-Umfrage vom 14. Oktober 2026 kommt die Koalition auf 43-44 Sitze, D66 und VVD verlieren je 5, JA21 liegt mit 18 Sitzen gleichauf mit der PVV. Knackpunkt ist das Steuerpaket 2027 ohne Mehrheit: Am 31. Oktober endeten die Gespräche mit sieben Oppositionsparteien (ohne PVV und FvD) ohne Einigung, JA21, SGP und BBB forderten Zugeständnisse bei Asyl, Stickstoff und Abtreibung, die D66 und CDA ablehnten; am 3. November billigte das Kabinett die von D66, VVD und CDA vereinbarten Änderungen (der 'Freiheitsbeitrag' von 347 Millionen entfällt, 1,5 Milliarden für die Kaufkraft, Box-3-Reform auf 2029 verschoben). Debatte am 4. November, Abstimmung in der Zweiten Kammer am 12. November, Mehrheit weiter unsicher. In der Peil.nl-Umfrage vom 23. Oktober fällt die Koalition auf 39 Sitze, und JA21 (20) überholt die PVV (19)."
   },
   "ultime_elezioni": {
    "data": "2025-10",
@@ -758,7 +761,7 @@ window.PAESI = [
     },
     {
      "partito": "JA21",
-     "pct": 6.0,
+     "pct": 6,
      "famiglia": "destra_nazionalista"
     }
    ]
@@ -833,7 +836,8 @@ window.PAESI = [
    "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Dutch_general_election",
    "https://politpro.eu/en/netherlands",
    "https://www.parlement.com/kabinet-jetten-2026-heden",
-   "https://nos.nl/artikel/2636518-kabinet-nodigt-zeven-oppositiepartijen-uit-voor-onderhandelingen-belastingplan"
+   "https://nos.nl/artikel/2636518-kabinet-nodigt-zeven-oppositiepartijen-uit-voor-onderhandelingen-belastingplan",
+   "https://nltimes.nl/2026/11/03/2027-tax-plan-eu15-bil-purchasing-power-freedom-contribution-scrapped"
   ],
   "anticipate": {
    "data": "2027-09",
@@ -841,7 +845,7 @@ window.PAESI = [
    "nota_en": "First minority cabinet since 1945, approval at 24%: a collapse and a snap election are likely well before 2030.",
    "nota_de": "Erstes Minderheitskabinett seit 1945, Zufriedenheit bei 24%: Sturz und Neuwahl deutlich vor 2030 wahrscheinlich."
   },
-  "popolazione": 18.0,
+  "popolazione": 18,
   "ue": true,
   "nome_en": "Netherlands",
   "nome_de": "Niederlande"
@@ -879,9 +883,9 @@ window.PAESI = [
    "dal": "2025-02",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Coalizione 'Arizona' di maggioranza impegnata in austerità e riforme (pensioni, lavoro) contestate dai sindacati. A ottobre 2026 è in crisi sul bilancio: dopo il secondo sciopero nazionale del 12 ottobre De Wever ha annullato lo State of the Union del 13, il 'kern' ha respinto il suo pacchetto ridotto da 4 miliardi e si negozia di nuovo un piano pluriennale da 10 miliardi, con MR e CD&V contrari all'aumento generale dell'IVA. Il 18 ottobre De Wever ha ritirato l'aumento generale dell'IVA, ma il 'kern' si è separato senza accordo il 19 e il 21 ottobre; le trattative riprendono il 28 ottobre e si parla di 'dodicesimi provvisori' se il bilancio non arriva in tempo. De Wever resta popolare e N-VA è l'unico partito di governo premiato nei sondaggi, mentre il Vlaams Belang lo supera in diverse rilevazioni fiamminghe.",
-   "note_en": "The majority 'Arizona' coalition is pursuing austerity and reforms (pensions, labour) contested by the unions. In October 2026 it is in a budget crisis: after the second national strike on 12 October De Wever cancelled the State of the Union on the 13th, the inner cabinet rejected his reduced 4 billion package and a 10 billion multi-year plan is being negotiated again, with MR and CD&V opposed to a general VAT increase. On 18 October De Wever dropped the general VAT rise, but the inner cabinet broke up without agreement on 19 and 21 October; talks resume on 28 October, with 'provisional twelfths' looming if the budget is not ready in time. De Wever remains popular and N-VA is the only governing party rewarded in the polls, while Vlaams Belang overtakes it in several Flemish surveys.",
-   "note_de": "Die Mehrheitskoalition 'Arizona' verfolgt Sparkurs und Reformen (Renten, Arbeit), die von den Gewerkschaften bekämpft werden. Im Oktober 2026 steckt sie in einer Haushaltskrise: Nach dem zweiten landesweiten Streik am 12. Oktober hat De Wever die State of the Union vom 13. abgesagt, der Kernkabinett hat sein verkleinertes 4-Milliarden-Paket abgelehnt, und es wird erneut über einen Mehrjahresplan von 10 Milliarden verhandelt, wobei MR und CD&V eine allgemeine Mehrwertsteuererhöhung ablehnen. Am 18. Oktober hat De Wever die allgemeine Mehrwertsteuererhöhung zurückgezogen, doch das Kernkabinett ging am 19. und 21. Oktober ohne Einigung auseinander; die Gespräche werden am 28. Oktober fortgesetzt, und es drohen 'vorläufige Zwölftel', falls der Haushalt nicht rechtzeitig steht. De Wever bleibt beliebt, und die N-VA ist die einzige Regierungspartei mit Zugewinnen in den Umfragen, während der Vlaams Belang sie in mehreren flämischen Erhebungen überholt."
+   "note": "Coalizione 'Arizona' di maggioranza impegnata in austerità e riforme (pensioni, lavoro) contestate dai sindacati. A ottobre 2026 è in crisi sul bilancio: dopo il secondo sciopero nazionale del 12 ottobre De Wever ha annullato lo State of the Union del 13, il 'kern' ha respinto il suo pacchetto ridotto da 4 miliardi e si negozia di nuovo un piano pluriennale da 10 miliardi, con MR e CD&V contrari all'aumento generale dell'IVA. Il 18 ottobre De Wever ha ritirato l'aumento generale dell'IVA, ma dopo altre riunioni senza esito il 'kern' si è separato senza accordo nella notte del 1° novembre (obiettivo: 10 miliardi di risparmi entro il 2029) e il 2 novembre De Wever ha presentato al re Filippo le dimissioni del governo; il re le tiene in sospeso, consulta i partiti della maggioranza dal 3 al 5 novembre e rivedrà De Wever il 6 novembre. Vooruit chiede 1,5 miliardi dai grandi patrimoni, il MR accusa Vooruit, Les Engagés stima al 50% la probabilità di elezioni anticipate e il CD&V prepara i 'dodicesimi provvisori'. De Wever resta popolare e N-VA è l'unico partito di governo premiato nei sondaggi, mentre il Vlaams Belang lo supera in diverse rilevazioni fiamminghe.",
+   "note_en": "The majority 'Arizona' coalition is pursuing austerity and reforms (pensions, labour) contested by the unions. In October 2026 it is in a budget crisis: after the second national strike on 12 October De Wever cancelled the State of the Union on the 13th, the inner cabinet rejected his reduced 4 billion package and a 10 billion multi-year plan is being negotiated again, with MR and CD&V opposed to a general VAT increase. On 18 October De Wever dropped the general VAT rise, but after further fruitless meetings the inner cabinet broke up without agreement in the night of 1 November (target: EUR 10 billion of savings by 2029) and on 2 November De Wever offered the government's resignation to King Philippe; the King is holding it in abeyance, is consulting the majority parties from 3 to 5 November and will see De Wever again on 6 November. Vooruit wants EUR 1.5 billion from large fortunes, the MR blames Vooruit, Les Engagés puts the chance of a snap election at 50% and CD&V is preparing 'provisional twelfths'. De Wever remains popular and N-VA is the only governing party rewarded in the polls, while Vlaams Belang overtakes it in several Flemish surveys.",
+   "note_de": "Die Mehrheitskoalition 'Arizona' verfolgt Sparkurs und Reformen (Renten, Arbeit), die von den Gewerkschaften bekämpft werden. Im Oktober 2026 steckt sie in einer Haushaltskrise: Nach dem zweiten landesweiten Streik am 12. Oktober hat De Wever die State of the Union vom 13. abgesagt, der Kernkabinett hat sein verkleinertes 4-Milliarden-Paket abgelehnt, und es wird erneut über einen Mehrjahresplan von 10 Milliarden verhandelt, wobei MR und CD&V eine allgemeine Mehrwertsteuererhöhung ablehnen. Am 18. Oktober hat De Wever die allgemeine Mehrwertsteuererhöhung zurückgezogen, doch nach weiteren ergebnislosen Sitzungen ging das Kernkabinett in der Nacht zum 1. November ohne Einigung auseinander (Ziel: 10 Milliarden Einsparungen bis 2029), und am 2. November bot De Wever König Philippe den Rücktritt der Regierung an; der König hält ihn in der Schwebe, konsultiert vom 3. bis 5. November die Mehrheitsparteien und empfängt De Wever erneut am 6. November. Vooruit fordert 1,5 Milliarden von großen Vermögen, die MR gibt Vooruit die Schuld, Les Engagés schätzt die Wahrscheinlichkeit vorgezogener Wahlen auf 50%, und die CD&V bereitet 'vorläufige Zwölftel' vor. De Wever bleibt beliebt, und die N-VA ist die einzige Regierungspartei mit Zugewinnen in den Umfragen, während der Vlaams Belang sie in mehreren flämischen Erhebungen überholt."
   },
   "ultime_elezioni": {
    "data": "2024-06",
@@ -913,7 +917,7 @@ window.PAESI = [
     },
     {
      "partito": "PS",
-     "pct": 8.0,
+     "pct": 8,
      "famiglia": "centrosinistra"
     }
    ]
@@ -921,9 +925,9 @@ window.PAESI = [
   "prossime_elezioni": {
    "data": "2029-06",
    "tipo": "legislative",
-   "note": "Scadenza fissa quinquennale (giugno 2029, insieme a regionali ed europee).",
-   "note_en": "Fixed five-year term (June 2029, alongside regional and European elections).",
-   "note_de": "Feste fünfjährige Wahlperiode (Juni 2029, zusammen mit Regional- und Europawahl)."
+   "note": "Scadenza fissa quinquennale (giugno 2029, insieme a regionali ed europee). Il 2 novembre 2026 De Wever ha offerto le dimissioni del governo: il re non le ha ancora accettate e un voto anticipato non è escluso.",
+   "note_en": "Fixed five-year term (June 2029, alongside regional and European elections). On 2 November 2026 De Wever offered the government's resignation: the King has not yet accepted it and a snap election is not ruled out.",
+   "note_de": "Feste fünfjährige Wahlperiode (Juni 2029, zusammen mit Regional- und Europawahl). Am 2. November 2026 bot De Wever den Rücktritt der Regierung an: Der König hat ihn noch nicht angenommen, eine vorgezogene Wahl ist nicht ausgeschlossen."
   },
   "sondaggi": {
    "data": "2026-10",
@@ -936,7 +940,7 @@ window.PAESI = [
     },
     {
      "partito": "N-VA (Fiandre)",
-     "pct": 23.0,
+     "pct": 23,
      "famiglia": "centrodestra"
     },
     {
@@ -951,7 +955,7 @@ window.PAESI = [
     },
     {
      "partito": "PS (Vallonia)",
-     "pct": 29.0,
+     "pct": 29,
      "famiglia": "centrosinistra"
     },
     {
@@ -988,7 +992,8 @@ window.PAESI = [
    "https://politpro.eu/nl/belgie",
    "https://www.vrt.be/vrtnws/nl/2026/05/26/de-stemming-peiling/",
    "https://en.wikipedia.org/wiki/2024_Belgian_federal_election",
-   "https://www.vrt.be/vrtnws/nl/liveblog/geen-state-of-the-union-in-kamer-burger-kijkt-met-open-mond-na~1790599460224/"
+   "https://www.vrt.be/vrtnws/nl/liveblog/geen-state-of-the-union-in-kamer-burger-kijkt-met-open-mond-na~1790599460224/",
+   "https://vrt.be/vrtnws/nl/liveblog/federale-kern-uiteen-zonder-akkoord-premier-de-wever-trekt-naar~1793247532380"
   ],
   "popolazione": 11.8,
   "ue": true,
@@ -1020,9 +1025,9 @@ window.PAESI = [
    "dal": "2025-03",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Coalizione tripartita nero-rosso-rosa in forte difficoltà: 63% di insoddisfatti, FPÖ al 39-40% e coalizione senza maggioranza nei sondaggi. Dopo il ritiro annunciato da Babler, l'8 ottobre 2026 la SPÖ ha nominato Holzleitner e Kucher co-presidenti ad interim; Marterbauer dovrebbe diventare vicecancelliere a inizio 2027. Il 15 ottobre il Nationalrat ha respinto la mozione di sfiducia della FPÖ contro il governo (contrari ÖVP, SPÖ, NEOS e Verdi); Stocker esclude elezioni anticipate.",
-   "note_en": "The three-party black-red-pink coalition is in deep trouble: 63% dissatisfied, FPÖ at 39-40% and the coalition without a majority in the polls. After Babler's announced withdrawal, on 8 October 2026 the SPÖ appointed Holzleitner and Kucher as interim co-leaders; Marterbauer is due to become vice-chancellor in early 2027. On 15 October the Nationalrat rejected the FPÖ no-confidence motion against the government (ÖVP, SPÖ, NEOS and Greens voting against); Stocker rules out a snap election.",
-   "note_de": "Die schwarz-rot-pinke Dreierkoalition steckt in großen Schwierigkeiten: 63% Unzufriedene, FPÖ bei 39-40% und keine Mehrheit für die Koalition in den Umfragen. Nach Bablers angekündigtem Rückzug hat die SPÖ am 8. Oktober 2026 Holzleitner und Kucher zu interimistischen Co-Vorsitzenden ernannt; Marterbauer soll Anfang 2027 Vizekanzler werden. Am 15. Oktober hat der Nationalrat den FPÖ-Misstrauensantrag gegen die Regierung abgelehnt (ÖVP, SPÖ, NEOS und Grüne dagegen); Stocker schließt Neuwahlen aus."
+   "note": "Coalizione tripartita nero-rosso-rosa in forte difficoltà: 63% di insoddisfatti, FPÖ al 37-40% e coalizione senza maggioranza nei sondaggi. Dopo il ritiro annunciato da Babler, l'8 ottobre 2026 la SPÖ ha nominato Holzleitner e Kucher co-presidenti ad interim; Marterbauer dovrebbe diventare vicecancelliere a inizio 2027. Il 15 ottobre il Nationalrat ha respinto la mozione di sfiducia della FPÖ contro il governo (contrari ÖVP, SPÖ, NEOS e Verdi); Stocker esclude elezioni anticipate.",
+   "note_en": "The three-party black-red-pink coalition is in deep trouble: 63% dissatisfied, FPÖ at 37-40% and the coalition without a majority in the polls. After Babler's announced withdrawal, on 8 October 2026 the SPÖ appointed Holzleitner and Kucher as interim co-leaders; Marterbauer is due to become vice-chancellor in early 2027. On 15 October the Nationalrat rejected the FPÖ no-confidence motion against the government (ÖVP, SPÖ, NEOS and Greens voting against); Stocker rules out a snap election.",
+   "note_de": "Die schwarz-rot-pinke Dreierkoalition steckt in großen Schwierigkeiten: 63% Unzufriedene, FPÖ bei 37-40% und keine Mehrheit für die Koalition in den Umfragen. Nach Bablers angekündigtem Rückzug hat die SPÖ am 8. Oktober 2026 Holzleitner und Kucher zu interimistischen Co-Vorsitzenden ernannt; Marterbauer soll Anfang 2027 Vizekanzler werden. Am 15. Oktober hat der Nationalrat den FPÖ-Misstrauensantrag gegen die Regierung abgelehnt (ÖVP, SPÖ, NEOS und Grüne dagegen); Stocker schließt Neuwahlen aus."
   },
   "ultime_elezioni": {
    "data": "2024-09",
@@ -1068,47 +1073,47 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "Lazarsfeld per oe24 (5-13 ottobre 2026)",
+   "fonte": "Lazarsfeld per oe24 (23-26 ottobre 2026)",
    "partiti": [
     {
      "partito": "FPÖ",
-     "pct": 40.0,
+     "pct": 37,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "ÖVP",
-     "pct": 19.0,
+     "pct": 21,
      "famiglia": "centrodestra"
     },
     {
      "partito": "SPÖ",
-     "pct": 14.0,
+     "pct": 15,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "Grüne",
-     "pct": 12.0,
+     "pct": 12,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "NEOS",
-     "pct": 6.0,
+     "pct": 6,
      "famiglia": "centro"
     },
     {
      "partito": "KPÖ",
-     "pct": 4.0,
+     "pct": 4,
      "famiglia": "sinistra"
     }
    ],
-   "fonte_en": "Lazarsfeld for oe24 (5-13 October 2026)",
-   "fonte_de": "Lazarsfeld für oe24 (5.-13. Oktober 2026)"
+   "fonte_en": "Lazarsfeld for oe24 (23-26 October 2026)",
+   "fonte_de": "Lazarsfeld für oe24 (23.-26. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "FPÖ",
    "leader": "Herbert Kickl",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 40.0,
+   "pct_sondaggio": 37,
    "pct_ultime_elezioni": 28.8,
    "trend": "stabile"
   },
@@ -1165,9 +1170,9 @@ window.PAESI = [
    "dal": "2023-12",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Coalizione pro-UE di Tusk a un anno dal voto del 2027, con il presidente Karol Nawrocki (area PiS) che usa il veto: il 15 ottobre 2026 ha bloccato altre tre leggi (codice elettorale, esecuzione delle sentenze CEDU, pubblicità politica). Polska 2050 è crollata nei sondaggi (circa 1%), mentre la destra è frammentata tra PiS, Konfederacja, Korona (KKP) e Rozwój Plus di Morawiecki; il PiS ha frenato il calo (18-25% a ottobre) e nel sondaggio OGB del 15 ottobre la coalizione di governo è senza maggioranza (215 seggi contro 245 della destra).",
-   "note_en": "Tusk's pro-EU coalition is a year from the 2027 vote, with President Karol Nawrocki (PiS camp) using his veto: on 15 October 2026 he blocked three more laws (electoral code, enforcement of ECHR judgments, political advertising). Polska 2050 has collapsed in the polls (about 1%), while the right is fragmented between PiS, Konfederacja, Korona (KKP) and Morawiecki's Rozwój Plus; PiS has halted its decline (18-25% in October) and in the OGB poll of 15 October the governing coalition has no majority (215 seats against 245 for the right).",
-   "note_de": "Tusks pro-europäische Koalition ein Jahr vor der Wahl 2027, mit Präsident Karol Nawrocki (PiS-Lager), der sein Veto einsetzt: Am 15. Oktober 2026 hat er drei weitere Gesetze blockiert (Wahlgesetzbuch, Vollstreckung von EGMR-Urteilen, politische Werbung). Polska 2050 ist in den Umfragen eingebrochen (rund 1%), während die Rechte zwischen PiS, Konfederacja, Korona (KKP) und Morawieckis Rozwój Plus zersplittert ist; die PiS hat ihren Abwärtstrend gestoppt (18-25% im Oktober), und in der OGB-Umfrage vom 15. Oktober hat die Regierungskoalition keine Mehrheit (215 Sitze gegen 245 für die Rechte)."
+   "note": "Coalizione pro-UE di Tusk a un anno dal voto del 2027, con il presidente Karol Nawrocki (area PiS) che usa il veto: il 15 ottobre 2026 ha bloccato altre tre leggi (codice elettorale, esecuzione delle sentenze CEDU, pubblicità politica). Polska 2050 è crollata nei sondaggi (circa 1%), mentre la destra è frammentata tra PiS, Konfederacja, Korona (KKP) e Rozwój Plus di Morawiecki; il PiS ha frenato il calo (18-25% a ottobre) e nel sondaggio OGB del 15 ottobre la coalizione di governo è senza maggioranza (215 seggi contro 245 della destra). Il 22 ottobre la leader di Polska 2050 Pełczyńska-Nałęcz ha lasciato governo e guida del partito. Dal 30 ottobre è aperto uno scontro sul Tribunale costituzionale: una giudice eletta dall'attuale Sejm ha sospeso per un mese il presidente Święczkowski e il suo vice, la procura ha chiesto di revocarne l'immunità, Nawrocki si è schierato con Święczkowski e il 31 ottobre Tusk ha escluso compromessi.",
+   "note_en": "Tusk's pro-EU coalition is a year from the 2027 vote, with President Karol Nawrocki (PiS camp) using his veto: on 15 October 2026 he blocked three more laws (electoral code, enforcement of ECHR judgments, political advertising). Polska 2050 has collapsed in the polls (about 1%), while the right is fragmented between PiS, Konfederacja, Korona (KKP) and Morawiecki's Rozwój Plus; PiS has halted its decline (18-25% in October) and in the OGB poll of 15 October the governing coalition has no majority (215 seats against 245 for the right). On 22 October Polska 2050 leader Pełczyńska-Nałęcz left the government and the party leadership. Since 30 October a clash over the Constitutional Tribunal has been under way: a judge elected by the current Sejm suspended President Święczkowski and his deputy for a month, prosecutors asked for their immunity to be lifted, Nawrocki sided with Święczkowski and on 31 October Tusk ruled out any compromise.",
+   "note_de": "Tusks pro-europäische Koalition ein Jahr vor der Wahl 2027, mit Präsident Karol Nawrocki (PiS-Lager), der sein Veto einsetzt: Am 15. Oktober 2026 hat er drei weitere Gesetze blockiert (Wahlgesetzbuch, Vollstreckung von EGMR-Urteilen, politische Werbung). Polska 2050 ist in den Umfragen eingebrochen (rund 1%), während die Rechte zwischen PiS, Konfederacja, Korona (KKP) und Morawieckis Rozwój Plus zersplittert ist; die PiS hat ihren Abwärtstrend gestoppt (18-25% im Oktober), und in der OGB-Umfrage vom 15. Oktober hat die Regierungskoalition keine Mehrheit (215 Sitze gegen 245 für die Rechte). Am 22. Oktober verließ die Polska-2050-Vorsitzende Pełczyńska-Nałęcz Regierung und Parteispitze. Seit dem 30. Oktober tobt ein Streit um das Verfassungsgericht: Eine vom aktuellen Sejm gewählte Richterin suspendierte Präsident Święczkowski und seinen Stellvertreter für einen Monat, die Staatsanwaltschaft beantragte die Aufhebung ihrer Immunität, Nawrocki stellte sich hinter Święczkowski, und am 31. Oktober schloss Tusk jeden Kompromiss aus."
   },
   "ultime_elezioni": {
    "data": "2023-10",
@@ -1207,53 +1212,53 @@ window.PAESI = [
    "note_de": "Reguläres Ende der Legislaturperiode (Herbst 2027)."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (18 ott 2026)",
+   "data": "2026-11",
+   "fonte": "PolitPro, media ponderata (3 nov 2026)",
    "partiti": [
     {
      "partito": "KO",
-     "pct": 34.2,
+     "pct": 33.1,
      "famiglia": "centrodestra"
     },
     {
      "partito": "PiS",
-     "pct": 21.9,
+     "pct": 22.5,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Konfederacja",
-     "pct": 13.8,
+     "pct": 12.8,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "KKP",
-     "pct": 9.2,
+     "pct": 9.3,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Lewica",
-     "pct": 6.7,
+     "pct": 6.8,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "Rozwój Plus",
-     "pct": 4.8,
+     "pct": 5.1,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Razem",
-     "pct": 3.9,
+     "pct": 4,
      "famiglia": "sinistra"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (18 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (18. Okt. 2026)"
+   "fonte_en": "PolitPro, weighted average (3 Nov 2026)",
+   "fonte_de": "PolitPro, gewichteter Durchschnitt (3. Nov. 2026)"
   },
   "destra_principale": {
    "partito": "PiS",
    "leader": "Jarosław Kaczyński",
    "gruppo_pe": "ECR",
-   "pct_sondaggio": 21.9,
+   "pct_sondaggio": 22.5,
    "pct_ultime_elezioni": 35.4,
    "trend": "stabile"
   },
@@ -1268,7 +1273,8 @@ window.PAESI = [
   "fonti": [
    "https://politpro.eu/en/poland",
    "https://notesfrompoland.com/2026/10/15/everything-you-need-to-know-one-year-ahead-of-polands-parliamentary-elections/",
-   "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election"
+   "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election",
+   "https://www.rp.pl/sady-i-trybunaly/art45423931-co-dzieje-sie-w-trybunale-konstytucyjnym-policja-i-zawieszenie-swieczkowskiego"
   ],
   "popolazione": 36.6,
   "ue": true,
@@ -1292,9 +1298,9 @@ window.PAESI = [
    "dal": "2026-05",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Alle elezioni del 12 aprile 2026 Tisza ha ottenuto 141 seggi su 199 (maggioranza dei due terzi), ponendo fine a 16 anni di governo Orbán; Magyar è premier dal 9 maggio 2026. Orbán è stato rieletto presidente di Fidesz a giugno 2026 e resta leader dell'opposizione. Il 12 ottobre 2026 Magyar ha annunciato che la nuova costituzione sarà sottoposta a referendum (processo di almeno un anno); nel sondaggio Europion del 14-15 ottobre Tisza è al 58%, Fidesz al 26% e Mi Hazánk al 12% tra chi esprime una preferenza. Secondo Publicus (8-16 ottobre) Tisza è al 63% contro il 25% di Fidesz, con un vantaggio che si riduce lentamente da maggio (73-20).",
-   "note_en": "At the election of 12 April 2026 Tisza won 141 of 199 seats (a two-thirds majority), ending 16 years of Orbán government; Magyar has been prime minister since 9 May 2026. Orbán was re-elected Fidesz president in June 2026 and remains leader of the opposition. On 12 October 2026 Magyar announced that the new constitution will be put to a referendum (a process of at least a year); in the Europion poll of 14-15 October Tisza stands at 58%, Fidesz at 26% and Mi Hazánk at 12% among those expressing a preference. According to Publicus (8-16 October) Tisza stands at 63% against 25% for Fidesz, with a lead slowly narrowing since May (73-20).",
-   "note_de": "Bei der Wahl am 12. April 2026 hat Tisza 141 von 199 Sitzen gewonnen (Zweidrittelmehrheit) und 16 Jahre Orbán-Regierung beendet; Magyar ist seit dem 9. Mai 2026 Ministerpräsident. Orbán wurde im Juni 2026 erneut zum Fidesz-Vorsitzenden gewählt und bleibt Oppositionsführer. Am 12. Oktober 2026 hat Magyar angekündigt, die neue Verfassung einem Referendum zu unterwerfen (ein Prozess von mindestens einem Jahr); in der Europion-Umfrage vom 14.-15. Oktober liegt Tisza bei 58%, Fidesz bei 26% und Mi Hazánk bei 12% unter den Befragten mit Parteipräferenz. Laut Publicus (8.-16. Oktober) liegt Tisza bei 63% gegen 25% für Fidesz, mit einem seit Mai (73-20) langsam schrumpfenden Vorsprung."
+   "note": "Alle elezioni del 12 aprile 2026 Tisza ha ottenuto 141 seggi su 199 (maggioranza dei due terzi), ponendo fine a 16 anni di governo Orbán; Magyar è premier dal 9 maggio 2026. Orbán è stato rieletto presidente di Fidesz a giugno 2026 e resta leader dell'opposizione. Il 12 ottobre 2026 Magyar ha annunciato che la nuova costituzione sarà sottoposta a referendum (processo di almeno un anno); nel sondaggio Europion del 14-15 ottobre Tisza è al 58%, Fidesz al 26% e Mi Hazánk al 12% tra chi esprime una preferenza. Secondo Publicus (8-16 ottobre) Tisza è al 63% contro il 25% di Fidesz, con un vantaggio che si riduce lentamente da maggio (73-20). Secondo Závecz (7-18 ottobre) Tisza è al 66% contro il 23% di Fidesz. Il 29 ottobre a Praga si è tenuta la prima riunione congiunta dei governi ceco e ungherese: Magyar e Babiš hanno concordato di rilanciare il gruppo di Visegrád.",
+   "note_en": "At the election of 12 April 2026 Tisza won 141 of 199 seats (a two-thirds majority), ending 16 years of Orbán government; Magyar has been prime minister since 9 May 2026. Orbán was re-elected Fidesz president in June 2026 and remains leader of the opposition. On 12 October 2026 Magyar announced that the new constitution will be put to a referendum (a process of at least a year); in the Europion poll of 14-15 October Tisza stands at 58%, Fidesz at 26% and Mi Hazánk at 12% among those expressing a preference. According to Publicus (8-16 October) Tisza stands at 63% against 25% for Fidesz, with a lead slowly narrowing since May (73-20). According to Závecz (7-18 October) Tisza stands at 66% against 23% for Fidesz. On 29 October the first joint meeting of the Czech and Hungarian governments took place in Prague: Magyar and Babiš agreed to revive the Visegrád Group.",
+   "note_de": "Bei der Wahl am 12. April 2026 hat Tisza 141 von 199 Sitzen gewonnen (Zweidrittelmehrheit) und 16 Jahre Orbán-Regierung beendet; Magyar ist seit dem 9. Mai 2026 Ministerpräsident. Orbán wurde im Juni 2026 erneut zum Fidesz-Vorsitzenden gewählt und bleibt Oppositionsführer. Am 12. Oktober 2026 hat Magyar angekündigt, die neue Verfassung einem Referendum zu unterwerfen (ein Prozess von mindestens einem Jahr); in der Europion-Umfrage vom 14.-15. Oktober liegt Tisza bei 58%, Fidesz bei 26% und Mi Hazánk bei 12% unter den Befragten mit Parteipräferenz. Laut Publicus (8.-16. Oktober) liegt Tisza bei 63% gegen 25% für Fidesz, mit einem seit Mai (73-20) langsam schrumpfenden Vorsprung. Laut Závecz (7.-18. Oktober) liegt Tisza bei 66% gegen 23% für Fidesz. Am 29. Oktober fand in Prag die erste gemeinsame Sitzung der tschechischen und der ungarischen Regierung statt: Magyar und Babiš vereinbarten, die Visegrád-Gruppe wiederzubeleben."
   },
   "ultime_elezioni": {
    "data": "2026-04",
@@ -1324,33 +1330,33 @@ window.PAESI = [
    "note_de": "Reguläres Ende der Legislaturperiode."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "Publicus, elettori decisi (8-16 ottobre 2026)",
+   "data": "2026-11",
+   "fonte": "PolitPro, media ponderata (3 nov 2026)",
    "partiti": [
     {
      "partito": "Tisza",
-     "pct": 63,
+     "pct": 62.3,
      "famiglia": "centrodestra"
     },
     {
      "partito": "Fidesz-KDNP",
-     "pct": 25,
+     "pct": 25.4,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Mi Hazánk",
-     "pct": 7,
+     "pct": 8.9,
      "famiglia": "destra_nazionalista"
     }
    ],
-   "fonte_en": "Publicus, decided voters (8-16 October 2026)",
-   "fonte_de": "Publicus, entschlossene Wähler (8.-16. Oktober 2026)"
+   "fonte_en": "PolitPro, weighted average (3 Nov 2026)",
+   "fonte_de": "PolitPro, gewichteter Durchschnitt (3. Nov. 2026)"
   },
   "destra_principale": {
    "partito": "Fidesz-KDNP",
    "leader": "Viktor Orbán",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 25,
+   "pct_sondaggio": 25.4,
    "pct_ultime_elezioni": 38.6,
    "trend": "stabile"
   },
@@ -1365,7 +1371,8 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election",
    "https://politpro.eu/en/hungary",
-   "https://index.hu/belfold/2026/10/22/publicus-felmeres-tisza-part-fidesz-tamogatas-magyar-peter-orban-viktor"
+   "https://index.hu/belfold/2026/10/22/publicus-felmeres-tisza-part-fidesz-tamogatas-magyar-peter-orban-viktor",
+   "https://m.echo24.cz/a/H5eMj/zpravy-domov-babis-s-magyarem-ozivuji-v4"
   ],
   "popolazione": 9.6,
   "ue": true,
@@ -1397,9 +1404,9 @@ window.PAESI = [
    "dal": "2025-12",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": true,
-   "note": "Terzo governo Babiš (ANO 9 ministri, Motoristé 4, SPD 3), nominato il 9 dicembre 2025; Tomio Okamura (SPD) è presidente della Camera. ANO è classificato qui come destra nazionalista perché membro di Patrioti per l'Europa e alleato di SPD, pur restando un partito populista a vocazione tecnocratica. Il governo ha superato una mozione di sfiducia il 1° ottobre 2026 (83 voti a favore su 101 necessari), ma alle amministrative del 9-10 ottobre ANO ha vinto in 6 capoluoghi regionali su 13 perdendo Praga e Brno, e al ballottaggio delle senatoriali del 17 ottobre non ha conquistato alcun seggio: l'opposizione conserva la maggioranza al Senato.",
-   "note_en": "Third Babiš government (ANO 9 ministers, Motoristé 4, SPD 3), appointed on 9 December 2025; Tomio Okamura (SPD) is speaker of the Chamber. ANO is classed here as nationalist right because it belongs to Patriots for Europe and is allied with the SPD, while remaining a populist party with a technocratic bent. The government survived a no-confidence motion on 1 October 2026 (83 votes in favour out of the 101 needed), but at the local elections of 9-10 October ANO won in 6 of 13 regional capitals, losing Prague and Brno, and in the Senate run-off of 17 October it took no seats: the opposition keeps its Senate majority.",
-   "note_de": "Dritte Regierung Babiš (ANO 9 Minister, Motoristé 4, SPD 3), ernannt am 9. Dezember 2025; Tomio Okamura (SPD) ist Präsident des Abgeordnetenhauses. ANO wird hier als nationalistische Rechte eingestuft, weil es den Patrioten für Europa angehört und mit der SPD verbündet ist, obwohl es eine populistische Partei mit technokratischer Ausrichtung bleibt. Die Regierung hat am 1. Oktober 2026 einen Misstrauensantrag überstanden (83 Ja-Stimmen bei 101 nötigen), doch bei den Kommunalwahlen vom 9.-10. Oktober gewann ANO nur in 6 von 13 Regionalhauptstädten und verlor Prag und Brünn, und in der Senatsstichwahl vom 17. Oktober errang es keinen Sitz: Die Opposition behält die Senatsmehrheit."
+   "note": "Terzo governo Babiš (ANO 9 ministri, Motoristé 4, SPD 3), nominato il 9 dicembre 2025; Tomio Okamura (SPD) è presidente della Camera. ANO è classificato qui come destra nazionalista perché membro di Patrioti per l'Europa e alleato di SPD, pur restando un partito populista a vocazione tecnocratica. Il governo ha superato una mozione di sfiducia il 1° ottobre 2026 (83 voti a favore su 101 necessari), ma alle amministrative del 9-10 ottobre ANO ha vinto in 6 capoluoghi regionali su 13 perdendo Praga e Brno, e al ballottaggio delle senatoriali del 17 ottobre non ha conquistato alcun seggio: l'opposizione conserva la maggioranza al Senato. Il 3 novembre Česká televize e Český rozhlas hanno scioperato contro l'abolizione del canone voluta da Babiš, passata in prima lettura con un voto notturno (seconda lettura attesa verso metà gennaio).",
+   "note_en": "Third Babiš government (ANO 9 ministers, Motoristé 4, SPD 3), appointed on 9 December 2025; Tomio Okamura (SPD) is speaker of the Chamber. ANO is classed here as nationalist right because it belongs to Patriots for Europe and is allied with the SPD, while remaining a populist party with a technocratic bent. The government survived a no-confidence motion on 1 October 2026 (83 votes in favour out of the 101 needed), but at the local elections of 9-10 October ANO won in 6 of 13 regional capitals, losing Prague and Brno, and in the Senate run-off of 17 October it took no seats: the opposition keeps its Senate majority. On 3 November Czech Television and Czech Radio went on strike against Babiš's plan to abolish the licence fee, which passed its first reading in an overnight vote (second reading expected around mid-January).",
+   "note_de": "Dritte Regierung Babiš (ANO 9 Minister, Motoristé 4, SPD 3), ernannt am 9. Dezember 2025; Tomio Okamura (SPD) ist Präsident des Abgeordnetenhauses. ANO wird hier als nationalistische Rechte eingestuft, weil es den Patrioten für Europa angehört und mit der SPD verbündet ist, obwohl es eine populistische Partei mit technokratischer Ausrichtung bleibt. Die Regierung hat am 1. Oktober 2026 einen Misstrauensantrag überstanden (83 Ja-Stimmen bei 101 nötigen), doch bei den Kommunalwahlen vom 9.-10. Oktober gewann ANO nur in 6 von 13 Regionalhauptstädten und verlor Prag und Brünn, und in der Senatsstichwahl vom 17. Oktober errang es keinen Sitz: Die Opposition behält die Senatsmehrheit. Am 3. November streikten das Tschechische Fernsehen und der Tschechische Rundfunk gegen die von Babiš betriebene Abschaffung der Rundfunkgebühren, die in einer nächtlichen Abstimmung die erste Lesung passierte (zweite Lesung etwa Mitte Januar erwartet)."
   },
   "ultime_elezioni": {
    "data": "2025-10",
@@ -1421,7 +1428,7 @@ window.PAESI = [
     },
     {
      "partito": "Piráti",
-     "pct": 9.0,
+     "pct": 9,
      "famiglia": "centro"
     },
     {
@@ -1444,27 +1451,27 @@ window.PAESI = [
    "note_de": "Reguläres Ende der Legislaturperiode; Präsidentschaftswahl im Januar 2028."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (18 ott 2026)",
+   "data": "2026-11",
+   "fonte": "PolitPro, media ponderata (3 nov 2026)",
    "partiti": [
     {
      "partito": "ANO",
-     "pct": 29.7,
+     "pct": 30.2,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "STAN",
-     "pct": 17.4,
+     "pct": 17.3,
      "famiglia": "centro"
     },
     {
      "partito": "ODS",
-     "pct": 12.9,
+     "pct": 12.3,
      "famiglia": "centrodestra"
     },
     {
      "partito": "SPD",
-     "pct": 8.1,
+     "pct": 7.9,
      "famiglia": "destra_nazionalista"
     },
     {
@@ -1474,25 +1481,25 @@ window.PAESI = [
     },
     {
      "partito": "Motoristé",
-     "pct": 5.2,
+     "pct": 5,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "TOP 09",
-     "pct": 3.1,
+     "pct": 3.3,
      "famiglia": "centrodestra"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (18 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (18. Okt. 2026)"
+   "fonte_en": "PolitPro, weighted average (3 Nov 2026)",
+   "fonte_de": "PolitPro, gewichteter Durchschnitt (3. Nov. 2026)"
   },
   "destra_principale": {
    "partito": "ANO",
    "leader": "Andrej Babiš",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 29.7,
+   "pct_sondaggio": 30.2,
    "pct_ultime_elezioni": 34.5,
-   "trend": "in_calo"
+   "trend": "stabile"
   },
   "scenario": {
    "trend": "destra_nazionalista",
@@ -1505,7 +1512,8 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election",
    "https://politpro.eu/en/czechia",
-   "https://balkaninsight.com/2026/10/12/czech-local-elections-deliver-warning-to-babiss-governing-coalition/rd/"
+   "https://balkaninsight.com/2026/10/12/czech-local-elections-deliver-warning-to-babiss-governing-coalition/rd/",
+   "https://m.echo24.cz/a/HUFFb/babis-poplatky-televize-rozhlas-studenti-protesty-stavka-media-financovani-vlada-snemovna-opozice-demokracie-obstrukce-nku"
   ],
   "popolazione": 10.9,
   "ue": true,
@@ -1535,11 +1543,11 @@ window.PAESI = [
     }
    ],
    "dal": "2023-10",
-   "tipo": "maggioranza",
+   "tipo": "minoranza",
    "destra_nazionalista_al_governo": true,
-   "note": "Smer è nominalmente socialdemocratico ma ha compiuto una svolta nazional-populista e filo-russa. Il 29 settembre 2026 il parlamento ha rimosso il vicepremier Taraba (quota SNS); la maggioranza è scesa a 76-78 seggi su 150 e Fico ha evocato elezioni anticipate a gennaio 2027 e una possibile alleanza con Republika, mentre la SNS (all'1,7%) dichiara che non voterà mai l'abbreviazione della legislatura. Nel sondaggio Infostat del 5-9 ottobre Smer torna primo (19,0% contro 18,5% di PS) per la prima volta da mesi. Alle regionali del 24 ottobre 2026 tutti gli otto governatori uscenti sono stati rieletti (quattro legati all'opposizione) e la coalizione non ha la maggioranza in nessuno degli otto consigli regionali; a Bratislava Vallo ha battuto il ministro Ráž con il 64,4%.",
-   "note_en": "Smer is nominally social democratic but has taken a national-populist, pro-Russian turn. On 29 September 2026 parliament removed Deputy Prime Minister Taraba (SNS quota); the majority fell to 76-78 of 150 seats and Fico raised the prospect of a snap election in January 2027 and a possible alliance with Republika, while the SNS (at 1.7%) says it will never vote to shorten the term. In the Infostat poll of 5-9 October Smer is back in first place (19.0% against 18.5% for PS) for the first time in months. In the regional elections of 24 October 2026 all eight incumbent governors were re-elected (four linked to the opposition) and the coalition won a majority in none of the eight regional councils; in Bratislava Vallo beat minister Ráž with 64.4%.",
-   "note_de": "Smer ist nominell sozialdemokratisch, hat aber eine nationalpopulistische, russlandfreundliche Wende vollzogen. Am 29. September 2026 hat das Parlament Vizepremier Taraba (SNS-Quote) abgesetzt; die Mehrheit ist auf 76-78 von 150 Sitzen geschrumpft, und Fico hat Neuwahlen im Januar 2027 und ein mögliches Bündnis mit Republika ins Spiel gebracht, während die SNS (bei 1,7%) erklärt, einer Verkürzung der Legislaturperiode nie zuzustimmen. In der Infostat-Umfrage vom 5.-9. Oktober liegt Smer erstmals seit Monaten wieder vorn (19,0% gegen 18,5% für PS). Bei den Regionalwahlen vom 24. Oktober 2026 wurden alle acht amtierenden Gouverneure wiedergewählt (vier davon der Opposition nahestehend), und die Koalition errang in keinem der acht Regionalparlamente eine Mehrheit; in Bratislava schlug Vallo Minister Ráž mit 64,4%."
+   "note": "Smer è nominalmente socialdemocratico ma ha compiuto una svolta nazional-populista e filo-russa. Il 29 settembre 2026 il parlamento ha rimosso il vicepremier Taraba (quota SNS); la maggioranza è scesa a 76-78 seggi su 150 e Fico ha evocato elezioni anticipate a gennaio 2027 e una possibile alleanza con Republika, mentre la SNS (all'1,7%) dichiara che non voterà mai l'abbreviazione della legislatura. Nel sondaggio Infostat del 5-9 ottobre Smer torna primo (19,0% contro 18,5% di PS) per la prima volta da mesi. Alle regionali del 24 ottobre 2026 tutti gli otto governatori uscenti sono stati rieletti (quattro legati all'opposizione) e la coalizione non ha la maggioranza in nessuno degli otto consigli regionali; a Bratislava Vallo ha battuto il ministro Ráž con il 64,4%. Il 3 novembre il deputato Malatinec ha lasciato Strana vidieka per il progetto di Taraba: la coalizione scende a 75 seggi su 150, uno in meno della maggioranza, e il parlamento ha rinviato ogni voto al 10 novembre; le opposizioni chiedono elezioni anticipate, Smer le respinge.",
+   "note_en": "Smer is nominally social democratic but has taken a national-populist, pro-Russian turn. On 29 September 2026 parliament removed Deputy Prime Minister Taraba (SNS quota); the majority fell to 76-78 of 150 seats and Fico raised the prospect of a snap election in January 2027 and a possible alliance with Republika, while the SNS (at 1.7%) says it will never vote to shorten the term. In the Infostat poll of 5-9 October Smer is back in first place (19.0% against 18.5% for PS) for the first time in months. In the regional elections of 24 October 2026 all eight incumbent governors were re-elected (four linked to the opposition) and the coalition won a majority in none of the eight regional councils; in Bratislava Vallo beat minister Ráž with 64.4%. On 3 November MP Malatinec left Strana vidieka for Taraba's project: the coalition falls to 75 of 150 seats, one short of a majority, and parliament has postponed all votes to 10 November; the opposition is calling for a snap election, which Smer rejects.",
+   "note_de": "Smer ist nominell sozialdemokratisch, hat aber eine nationalpopulistische, russlandfreundliche Wende vollzogen. Am 29. September 2026 hat das Parlament Vizepremier Taraba (SNS-Quote) abgesetzt; die Mehrheit ist auf 76-78 von 150 Sitzen geschrumpft, und Fico hat Neuwahlen im Januar 2027 und ein mögliches Bündnis mit Republika ins Spiel gebracht, während die SNS (bei 1,7%) erklärt, einer Verkürzung der Legislaturperiode nie zuzustimmen. In der Infostat-Umfrage vom 5.-9. Oktober liegt Smer erstmals seit Monaten wieder vorn (19,0% gegen 18,5% für PS). Bei den Regionalwahlen vom 24. Oktober 2026 wurden alle acht amtierenden Gouverneure wiedergewählt (vier davon der Opposition nahestehend), und die Koalition errang in keinem der acht Regionalparlamente eine Mehrheit; in Bratislava schlug Vallo Minister Ráž mit 64,4%. Am 3. November wechselte der Abgeordnete Malatinec von Strana vidieka zu Tarabas Projekt: Die Koalition sinkt auf 75 von 150 Sitzen, einen weniger als die Mehrheit, und das Parlament hat alle Abstimmungen auf den 10. November vertagt; die Opposition fordert Neuwahlen, Smer lehnt sie ab."
   },
   "ultime_elezioni": {
    "data": "2023-09",
@@ -1551,7 +1559,7 @@ window.PAESI = [
     },
     {
      "partito": "PS",
-     "pct": 18.0,
+     "pct": 18,
      "famiglia": "centro"
     },
     {
@@ -1585,54 +1593,54 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (18 ott 2026)",
+   "fonte": "AKO per JOJ 24 (21-28 ottobre 2026)",
    "partiti": [
     {
      "partito": "PS",
-     "pct": 19.0,
+     "pct": 19.1,
      "famiglia": "centro"
     },
     {
      "partito": "Smer-SD",
-     "pct": 17.3,
+     "pct": 16.6,
      "famiglia": "sinistra"
     },
     {
      "partito": "Republika",
-     "pct": 12.4,
+     "pct": 10.4,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Slovensko",
-     "pct": 9.6,
+     "pct": 9.9,
      "famiglia": "centrodestra"
     },
     {
      "partito": "SaS",
-     "pct": 8.2,
+     "pct": 8.6,
      "famiglia": "centro"
     },
     {
      "partito": "Hlas-SD",
-     "pct": 7.1,
+     "pct": 8.2,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "KDH",
-     "pct": 6.6,
+     "pct": 7.3,
      "famiglia": "centrodestra"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (18 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (18. Okt. 2026)"
+   "fonte_en": "AKO for JOJ 24 (21-28 October 2026)",
+   "fonte_de": "AKO für JOJ 24 (21.-28. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "Republika",
    "leader": "Milan Uhrík",
    "gruppo_pe": "ESN",
-   "pct_sondaggio": 12.4,
+   "pct_sondaggio": 10.4,
    "pct_ultime_elezioni": 4.7,
-   "trend": "in_crescita"
+   "trend": "in_calo"
   },
   "scenario": {
    "trend": "sinistra",
@@ -1646,7 +1654,8 @@ window.PAESI = [
   "fonti": [
    "https://politpro.eu/en/slovakia",
    "https://spectator.sme.sk/politics-and-society/c/fico-january-early-election-coalition-crisis",
-   "https://newsnow.tasr.sk/official-results-all-eight-regions-re-elect-incumbent-governors/"
+   "https://newsnow.tasr.sk/official-results-all-eight-regions-re-elect-incumbent-governors/",
+   "https://www.pravda.sk/spravy/domace/clanok/2071471-koalicia-stratila-vacsinu-parlament-odklada-rokovanie-taraba-ziskal-huliakovho-poslanca-ficovi-chyba-jeden-hlas"
   ],
   "anticipate": {
    "data": "2027-01",
@@ -1680,21 +1689,21 @@ window.PAESI = [
    "dal": "2026-10",
    "tipo": "minoranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Il PSD è uscito dalla grande coalizione il 23 aprile 2026 e il 5 maggio il governo Bolojan è caduto con una mozione PSD-AUR. Dopo cinque mesi di stallo, il 20 ottobre 2026 il Parlamento ha votato la fiducia al governo del diplomatico indipendente Luca Niculescu con 280 sì e 58 no (servivano 233): un esecutivo di minoranza con ministri del PSD e indipendenti, sostenuto dall'esterno per almeno sei mesi da PNL e UDMR, mentre USR e AUR sono all'opposizione. Il primo banco di prova è il bilancio 2027, atteso a dicembre.",
-   "note_en": "The PSD left the grand coalition on 23 April 2026 and on 5 May the Bolojan government fell to a PSD-AUR motion. After five months of deadlock, on 20 October 2026 parliament passed a confidence vote in the government of independent diplomat Luca Niculescu by 280 to 58 (233 needed): a minority executive of PSD and independent ministers, backed from outside for at least six months by the PNL and UDMR, while USR and AUR are in opposition. The first test is the 2027 budget, due in December.",
-   "note_de": "Die PSD ist am 23. April 2026 aus der Großen Koalition ausgetreten, und am 5. Mai ist die Regierung Bolojan durch einen Misstrauensantrag von PSD und AUR gestürzt. Nach fünf Monaten Blockade hat das Parlament am 20. Oktober 2026 der Regierung des parteilosen Diplomaten Luca Niculescu mit 280 zu 58 Stimmen das Vertrauen ausgesprochen (233 nötig): eine Minderheitsregierung aus PSD- und parteilosen Ministern, die PNL und UDMR für mindestens sechs Monate von außen stützen, während USR und AUR in der Opposition sind. Erste Bewährungsprobe ist der Haushalt 2027, der im Dezember ansteht."
+   "note": "Il PSD è uscito dalla grande coalizione il 23 aprile 2026 e il 5 maggio il governo Bolojan è caduto con una mozione PSD-AUR. Dopo cinque mesi di stallo, il 20 ottobre 2026 il Parlamento ha votato la fiducia al governo del diplomatico indipendente Luca Niculescu con 280 sì e 58 no (servivano 233): un esecutivo di minoranza con ministri del PSD e indipendenti, sostenuto dall'esterno per almeno sei mesi da PNL e UDMR, mentre USR e AUR sono all'opposizione. Il primo banco di prova è il bilancio 2027, atteso a dicembre. Il 30 ottobre il governo ha approvato una prima rettifica d'urgenza del bilancio 2026 (sanità, stipendi arretrati dell'ordine pubblico, sussidi agricoli) mantenendo l'obiettivo di deficit al 6,2% del PIL; una seconda rettifica è attesa a metà novembre.",
+   "note_en": "The PSD left the grand coalition on 23 April 2026 and on 5 May the Bolojan government fell to a PSD-AUR motion. After five months of deadlock, on 20 October 2026 parliament passed a confidence vote in the government of independent diplomat Luca Niculescu by 280 to 58 (233 needed): a minority executive of PSD and independent ministers, backed from outside for at least six months by the PNL and UDMR, while USR and AUR are in opposition. The first test is the 2027 budget, due in December. On 30 October the government adopted a first emergency revision of the 2026 budget (health, overdue public-order pay, farm subsidies) while keeping the deficit target at 6.2% of GDP; a second revision is due in mid-November.",
+   "note_de": "Die PSD ist am 23. April 2026 aus der Großen Koalition ausgetreten, und am 5. Mai ist die Regierung Bolojan durch einen Misstrauensantrag von PSD und AUR gestürzt. Nach fünf Monaten Blockade hat das Parlament am 20. Oktober 2026 der Regierung des parteilosen Diplomaten Luca Niculescu mit 280 zu 58 Stimmen das Vertrauen ausgesprochen (233 nötig): eine Minderheitsregierung aus PSD- und parteilosen Ministern, die PNL und UDMR für mindestens sechs Monate von außen stützen, während USR und AUR in der Opposition sind. Erste Bewährungsprobe ist der Haushalt 2027, der im Dezember ansteht. Am 30. Oktober beschloss die Regierung eine erste Dringlichkeitsänderung des Haushalts 2026 (Gesundheit, ausstehende Gehälter der Ordnungskräfte, Agrarbeihilfen) und hielt am Defizitziel von 6,2% des BIP fest; eine zweite Änderung wird Mitte November erwartet."
   },
   "ultime_elezioni": {
    "data": "2024-12",
    "risultati": [
     {
      "partito": "PSD",
-     "pct": 22.0,
+     "pct": 22,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "AUR",
-     "pct": 18.0,
+     "pct": 18,
      "famiglia": "destra_nazionalista"
     },
     {
@@ -1728,53 +1737,48 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (15 ott 2026)",
+   "fonte": "CURS (22-27 ottobre 2026)",
    "partiti": [
     {
      "partito": "AUR",
-     "pct": 35.9,
+     "pct": 34,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "PSD",
-     "pct": 23.0,
+     "pct": 26,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "PNL",
-     "pct": 17.0,
+     "pct": 16,
      "famiglia": "centrodestra"
     },
     {
      "partito": "USR",
-     "pct": 8.2,
+     "pct": 8,
      "famiglia": "centro"
     },
     {
      "partito": "UDMR",
-     "pct": 5.1,
+     "pct": 5,
      "famiglia": "centrodestra"
     },
     {
      "partito": "SOS România",
-     "pct": 2.9,
-     "famiglia": "destra_nazionalista"
-    },
-    {
-     "partito": "POT",
-     "pct": 2.3,
+     "pct": 2,
      "famiglia": "destra_nazionalista"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (15 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (15. Okt. 2026)"
+   "fonte_en": "CURS (22-27 October 2026)",
+   "fonte_de": "CURS (22.-27. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "AUR",
    "leader": "George Simion",
    "gruppo_pe": "ECR",
-   "pct_sondaggio": 35.9,
-   "pct_ultime_elezioni": 18.0,
+   "pct_sondaggio": 34,
+   "pct_ultime_elezioni": 18,
    "trend": "in_crescita"
   },
   "scenario": {
@@ -1788,7 +1792,8 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/2026_Romanian_political_crisis",
    "https://politpro.eu/en/romania",
-   "https://agerpres.ro/english/2026/10/20/decree-appointing-niculescu-government-published-in-romania-s-official-gazette--1605099"
+   "https://agerpres.ro/english/2026/10/20/decree-appointing-niculescu-government-published-in-romania-s-official-gazette--1605099",
+   "https://en.wikipedia.org/wiki/Next_Romanian_parliamentary_election"
   ],
   "anticipate": {
    "data": "2027-06",
@@ -1818,9 +1823,9 @@ window.PAESI = [
    "dal": "2026-05",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": false,
-   "note": "L'ex presidente Radev ha vinto le anticipate del 19 aprile 2026 (settime dal 2021) con il 44,6% e 131 seggi su 240: primo governo monocolore con maggioranza assoluta dal 1997. Bulgaria Progressista è un movimento populista-sovranista di matrice sociale, con posizioni ambigue su Russia e Ucraina; classificazione centrosinistra indicativa. Al primo turno delle presidenziali del 25 ottobre 2026 la presidente Iotova ha ottenuto il 34,8% contro il 32,0% dell'ex premier tecnico Gyurov sostenuto dall'opposizione, un risultato molto più serrato dei sondaggi: ballottaggio il 1° novembre. Il 15 ottobre proteste a Sofia dopo gli attacchi con droni a navi mercantili nel Mar Nero.",
-   "note_en": "Former president Radev won the snap election of 19 April 2026 (the seventh since 2021) with 44.6% and 131 of 240 seats: the first single-party government with an absolute majority since 1997. Progressive Bulgaria is a populist-sovereignist movement with a social bent and ambiguous positions on Russia and Ukraine; the centre-left classification is indicative. In the first round of the presidential election on 25 October 2026 President Iotova took 34.8% against 32.0% for the former caretaker prime minister Gyurov, backed by the opposition, a far closer result than the polls suggested: run-off on 1 November. Protests in Sofia on 15 October after drone attacks on merchant ships in the Black Sea.",
-   "note_de": "Ex-Präsident Radev hat die vorgezogene Wahl vom 19. April 2026 (die siebte seit 2021) mit 44,6% und 131 von 240 Sitzen gewonnen: die erste Alleinregierung mit absoluter Mehrheit seit 1997. Progressives Bulgarien ist eine populistisch-souveränistische Bewegung mit sozialer Prägung und zweideutigen Positionen zu Russland und der Ukraine; die Einstufung als Mitte-links ist indikativ. Im ersten Wahlgang der Präsidentschaftswahl am 25. Oktober 2026 erhielt Präsidentin Iotova 34,8% gegen 32,0% für den von der Opposition unterstützten früheren Übergangspremier Gyurov, ein viel knapperes Ergebnis als in den Umfragen: Stichwahl am 1. November. Am 15. Oktober Proteste in Sofia nach Drohnenangriffen auf Handelsschiffe im Schwarzen Meer."
+   "note": "L'ex presidente Radev ha vinto le anticipate del 19 aprile 2026 (settime dal 2021) con il 44,6% e 131 seggi su 240: primo governo monocolore con maggioranza assoluta dal 1997. Bulgaria Progressista è un movimento populista-sovranista di matrice sociale, con posizioni ambigue su Russia e Ucraina; classificazione centrosinistra indicativa. La presidente uscente Iliana Iotova, ex vice di Radev, ha vinto il ballottaggio presidenziale del 1° novembre 2026 con il 57,6% contro il 39,5% dell'ex premier tecnico Gyurov sostenuto dall'opposizione, dopo un primo turno serrato (34,8% contro 32,0%, con un'affluenza del 23%, la più bassa di sempre); è la prima donna eletta presidente e si insedierà il 22 gennaio 2027. Il 15 ottobre proteste a Sofia dopo gli attacchi con droni a navi mercantili nel Mar Nero.",
+   "note_en": "Former president Radev won the snap election of 19 April 2026 (the seventh since 2021) with 44.6% and 131 of 240 seats: the first single-party government with an absolute majority since 1997. Progressive Bulgaria is a populist-sovereignist movement with a social bent and ambiguous positions on Russia and Ukraine; the centre-left classification is indicative. Incumbent President Iliana Iotova, Radev's former vice-president, won the presidential run-off on 1 November 2026 with 57.6% against 39.5% for the former caretaker prime minister Gyurov, backed by the opposition, after a close first round (34.8% against 32.0%, on a record-low 23% turnout); she is the first woman elected president and takes office on 22 January 2027. Protests in Sofia on 15 October after drone attacks on merchant ships in the Black Sea.",
+   "note_de": "Ex-Präsident Radev hat die vorgezogene Wahl vom 19. April 2026 (die siebte seit 2021) mit 44,6% und 131 von 240 Sitzen gewonnen: die erste Alleinregierung mit absoluter Mehrheit seit 1997. Progressives Bulgarien ist eine populistisch-souveränistische Bewegung mit sozialer Prägung und zweideutigen Positionen zu Russland und der Ukraine; die Einstufung als Mitte-links ist indikativ. Die amtierende Präsidentin Iliana Iotova, frühere Vizepräsidentin unter Radev, gewann die Präsidentschaftsstichwahl am 1. November 2026 mit 57,6% gegen 39,5% für den von der Opposition unterstützten früheren Übergangspremier Gyurov, nach einem knappen ersten Wahlgang (34,8% gegen 32,0%, bei einer Rekordtiefstbeteiligung von 23%); sie ist die erste gewählte Präsidentin und tritt ihr Amt am 22. Januar 2027 an. Am 15. Oktober Proteste in Sofia nach Drohnenangriffen auf Handelsschiffe im Schwarzen Meer."
   },
   "ultime_elezioni": {
    "data": "2026-04",
@@ -1855,58 +1860,58 @@ window.PAESI = [
   "prossime_elezioni": {
    "data": "2030-04",
    "tipo": "legislative",
-   "note": "Legislative a scadenza naturale nel 2030; ballottaggio presidenziale Iotova-Gyurov il 1° novembre 2026 (primo turno 34,8% contro 32,0%).",
-   "note_en": "Parliamentary election at the end of the regular term in 2030; presidential run-off Iotova-Gyurov on 1 November 2026 (first round 34.8% against 32.0%).",
-   "note_de": "Parlamentswahl zum regulären Ende der Legislaturperiode 2030; Präsidentschaftsstichwahl Iotova-Gyurov am 1. November 2026 (erster Wahlgang 34,8% gegen 32,0%)."
+   "note": "Legislative a scadenza naturale nel 2030; Iotova eletta presidente al ballottaggio del 1° novembre 2026 (57,6% contro 39,5% per Gyurov), insediamento il 22 gennaio 2027.",
+   "note_en": "Parliamentary election at the end of the regular term in 2030; Iotova elected president in the run-off on 1 November 2026 (57.6% against 39.5% for Gyurov), taking office on 22 January 2027.",
+   "note_de": "Parlamentswahl zum regulären Ende der Legislaturperiode 2030; Iotova in der Stichwahl am 1. November 2026 zur Präsidentin gewählt (57,6% gegen 39,5% für Gyurov), Amtsantritt am 22. Januar 2027."
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (18 ott 2026)",
+   "fonte": "Gallup International (pubblicato 22 ottobre 2026), via PolitPro",
    "partiti": [
     {
      "partito": "Bulgaria Progressista",
-     "pct": 42.3,
+     "pct": 36.3,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "GERB-SDS",
-     "pct": 13.6,
+     "pct": 15,
      "famiglia": "centrodestra"
     },
     {
      "partito": "PP",
-     "pct": 8.9,
+     "pct": 12.5,
+     "famiglia": "centro"
+    },
+    {
+     "partito": "DPS",
+     "pct": 7.1,
      "famiglia": "centro"
     },
     {
      "partito": "DB",
-     "pct": 7.4,
+     "pct": 6.8,
      "famiglia": "centro"
     },
     {
      "partito": "Vazrazhdane",
-     "pct": 6.2,
+     "pct": 6.4,
      "famiglia": "destra_nazionalista"
     },
     {
-     "partito": "DPS",
-     "pct": 6.1,
-     "famiglia": "centro"
-    },
-    {
      "partito": "BSP",
-     "pct": 3.3,
+     "pct": 3.2,
      "famiglia": "centrosinistra"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (18 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (18. Okt. 2026)"
+   "fonte_en": "Gallup International (published 22 October 2026), via PolitPro",
+   "fonte_de": "Gallup International (veröffentlicht 22. Oktober 2026), via PolitPro"
   },
   "destra_principale": {
    "partito": "Vazrazhdane",
    "leader": "Kostadin Kostadinov",
    "gruppo_pe": "ESN",
-   "pct_sondaggio": 6.2,
+   "pct_sondaggio": 6.4,
    "pct_ultime_elezioni": 4.3,
    "trend": "in_crescita"
   },
@@ -1914,14 +1919,15 @@ window.PAESI = [
    "trend": "centrosinistra",
    "status_quo": "centrosinistra",
    "coalizione": "centrosinistra",
-   "commento_coalizione": "Bulgaria Progressista resta dominante (40-44%) anche se in lieve calo; Vazrazhdane, crollato dal 13% del 2024 al 4% del 2026, recupera leggermente. La destra radicale non è in grado di governare; il vero nodo è la deriva sovranista dello stesso governo Radev.",
-   "commento_coalizione_en": "Progressive Bulgaria remains dominant (40-44%) though slightly down; Vazrazhdane, which collapsed from 13% in 2024 to 4% in 2026, is recovering slightly. The radical right is in no position to govern; the real issue is the sovereignist drift of the Radev government itself.",
-   "commento_coalizione_de": "Progressives Bulgarien bleibt dominant (40-44%), wenn auch mit leichtem Rückgang; Wasraschdane, von 13% im Jahr 2024 auf 4% im Jahr 2026 eingebrochen, erholt sich leicht. Die radikale Rechte ist nicht regierungsfähig; der eigentliche Knackpunkt ist der souveränistische Kurs der Regierung Radev selbst."
+   "commento_coalizione": "Bulgaria Progressista resta dominante (36-42%) ma in calo; Vazrazhdane, crollato dal 13% del 2024 al 4% del 2026, recupera leggermente. La destra radicale non è in grado di governare; il vero nodo è la deriva sovranista dello stesso governo Radev.",
+   "commento_coalizione_en": "Progressive Bulgaria remains dominant (36-42%) but is slipping; Vazrazhdane, which collapsed from 13% in 2024 to 4% in 2026, is recovering slightly. The radical right is in no position to govern; the real issue is the sovereignist drift of the Radev government itself.",
+   "commento_coalizione_de": "Progressives Bulgarien bleibt dominant (36-42%), verliert aber an Zustimmung; Wasraschdane, von 13% im Jahr 2024 auf 4% im Jahr 2026 eingebrochen, erholt sich leicht. Die radikale Rechte ist nicht regierungsfähig; der eigentliche Knackpunkt ist der souveränistische Kurs der Regierung Radev selbst."
   },
   "fonti": [
    "https://politpro.eu/en/bulgaria",
    "https://en.wikipedia.org/wiki/Radev_government",
-   "https://tvpworld.com/96129494/bulgaria-iliana-iotova-andrey-gyurov-set-for-presidential-election-runoff"
+   "https://tvpworld.com/96129494/bulgaria-iliana-iotova-andrey-gyurov-set-for-presidential-election-runoff",
+   "https://www.nbcnews.com/world/europe/iliana-yotova-wins-runoff-become-bulgarias-first-elected-female-presid-rcna606969"
   ],
   "popolazione": 6.4,
   "ue": true,
@@ -1949,9 +1955,9 @@ window.PAESI = [
    "dal": "2024-05",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": true,
-   "note": "Terzo governo Plenković: HDZ con il Movimento Patriottico (DP) di Penava e il sostegno dei deputati delle minoranze. Rapporti tesi con DP nel 2026, ma Plenković non ha alternative; il gradimento del governo è ai minimi, con HDZ al 25% in CRO Demoskop di ottobre. Il 13-14 ottobre 2026 il Sabor ha discusso per dieci ore la mozione di revoca del premier presentata dall'SDP (54 firme) per lo scandalo dei rifiuti pericolosi in Lika; il voto, rinviato alla settimana del 20 ottobre, è dato per respinto dalla maggioranza HDZ-DP-minoranze.",
-   "note_en": "Third Plenković government: HDZ with Penava's Homeland Movement (DP) and the support of the minority MPs. Relations with DP were tense in 2026, but Plenković has no alternative; approval of the government is at its lowest, with HDZ at 25% in October's CRO Demoskop. On 13-14 October 2026 the Sabor debated for ten hours the SDP motion to remove the prime minister (54 signatures) over the hazardous-waste scandal in Lika; the vote, postponed to the week of 20 October, is expected to be rejected by the HDZ-DP-minorities majority.",
-   "note_de": "Dritte Regierung Plenković: HDZ mit Penavas Heimatbewegung (DP) und der Unterstützung der Minderheitenabgeordneten. 2026 angespanntes Verhältnis zur DP, doch Plenković hat keine Alternative; die Zustimmung zur Regierung ist auf dem Tiefpunkt, die HDZ liegt im CRO Demoskop vom Oktober bei 25%. Am 13.-14. Oktober 2026 hat der Sabor zehn Stunden lang über den Abberufungsantrag der SDP gegen den Premier (54 Unterschriften) wegen des Giftmüllskandals in Lika debattiert; die auf die Woche des 20. Oktober vertagte Abstimmung dürfte an der Mehrheit aus HDZ, DP und Minderheiten scheitern."
+   "note": "Terzo governo Plenković: HDZ con il Movimento Patriottico (DP) di Penava e il sostegno dei deputati delle minoranze. Rapporti tesi con DP nel 2026, ma Plenković non ha alternative; il gradimento del governo è ai minimi, con HDZ al 25% in CRO Demoskop di ottobre. Il 13-14 ottobre 2026 il Sabor ha discusso per dieci ore la mozione di revoca del premier presentata dall'SDP (54 firme) per lo scandalo dei rifiuti pericolosi in Lika; il 21 ottobre la mozione è stata respinta con 55 sì, 79 no e 2 astenuti (il 44° tentativo dell'opposizione contro Plenković).",
+   "note_en": "Third Plenković government: HDZ with Penava's Homeland Movement (DP) and the support of the minority MPs. Relations with DP were tense in 2026, but Plenković has no alternative; approval of the government is at its lowest, with HDZ at 25% in October's CRO Demoskop. On 13-14 October 2026 the Sabor debated for ten hours the SDP motion to remove the prime minister (54 signatures) over the hazardous-waste scandal in Lika; on 21 October the motion was defeated by 55 votes to 79 with 2 abstentions (the opposition's 44th attempt against Plenković).",
+   "note_de": "Dritte Regierung Plenković: HDZ mit Penavas Heimatbewegung (DP) und der Unterstützung der Minderheitenabgeordneten. 2026 angespanntes Verhältnis zur DP, doch Plenković hat keine Alternative; die Zustimmung zur Regierung ist auf dem Tiefpunkt, die HDZ liegt im CRO Demoskop vom Oktober bei 25%. Am 13.-14. Oktober 2026 hat der Sabor zehn Stunden lang über den Abberufungsantrag der SDP gegen den Premier (54 Unterschriften) wegen des Giftmüllskandals in Lika debattiert; am 21. Oktober wurde der Antrag mit 55 zu 79 Stimmen bei 2 Enthaltungen abgelehnt (der 44. Versuch der Opposition gegen Plenković)."
   },
   "ultime_elezioni": {
    "data": "2024-04",
@@ -1978,7 +1984,7 @@ window.PAESI = [
     },
     {
      "partito": "Most",
-     "pct": 8.0,
+     "pct": 8,
      "famiglia": "destra_nazionalista"
     }
    ]
@@ -2006,12 +2012,12 @@ window.PAESI = [
     },
     {
      "partito": "Možemo!",
-     "pct": 17.0,
+     "pct": 17,
      "famiglia": "sinistra"
     },
     {
      "partito": "Most",
-     "pct": 11.0,
+     "pct": 11,
      "famiglia": "destra_nazionalista"
     },
     {
@@ -2027,8 +2033,8 @@ window.PAESI = [
    "partito": "Most",
    "leader": "Božo Petrov",
    "gruppo_pe": "ECR",
-   "pct_sondaggio": 11.0,
-   "pct_ultime_elezioni": 8.0,
+   "pct_sondaggio": 11,
+   "pct_ultime_elezioni": 8,
    "trend": "in_crescita"
   },
   "scenario": {
@@ -2044,7 +2050,8 @@ window.PAESI = [
   },
   "fonti": [
    "https://politpro.eu/en/croatia",
-   "https://en.wikipedia.org/wiki/Cabinet_of_Andrej_Plenkovi%C4%87_III"
+   "https://en.wikipedia.org/wiki/Cabinet_of_Andrej_Plenkovi%C4%87_III",
+   "https://www.novilist.hr/?p=1782520"
   ],
   "popolazione": 3.9,
   "ue": true,
@@ -2137,52 +2144,52 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (15 ott 2026)",
+   "fonte": "Mediana per POP TV (19-22 ottobre 2026)",
    "partiti": [
     {
      "partito": "SDS",
-     "pct": 28.1,
+     "pct": 27,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Svoboda (GS)",
-     "pct": 25.0,
+     "pct": 24.1,
      "famiglia": "centro"
     },
     {
      "partito": "SD",
-     "pct": 10.4,
+     "pct": 10.3,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "NSi-SLS-Fokus",
-     "pct": 9.9,
+     "pct": 9.8,
      "famiglia": "centrodestra"
     },
     {
      "partito": "Levica-Vesna",
-     "pct": 7.8,
+     "pct": 8.1,
      "famiglia": "sinistra"
     },
     {
-     "partito": "Resni.ca",
-     "pct": 4.1,
-     "famiglia": "destra_nazionalista"
+     "partito": "Demokrati",
+     "pct": 4.6,
+     "famiglia": "centrodestra"
     },
     {
-     "partito": "Demokrati",
-     "pct": 3.7,
-     "famiglia": "centrodestra"
+     "partito": "Resni.ca",
+     "pct": 4.2,
+     "famiglia": "destra_nazionalista"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (15 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (15. Okt. 2026)"
+   "fonte_en": "Mediana for POP TV (19-22 October 2026)",
+   "fonte_de": "Mediana für POP TV (19.-22. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "SDS",
    "leader": "Janez Janša",
    "gruppo_pe": "PPE",
-   "pct_sondaggio": 28.1,
+   "pct_sondaggio": 27,
    "pct_ultime_elezioni": 27.9,
    "trend": "stabile"
   },
@@ -2232,22 +2239,22 @@ window.PAESI = [
    "dal": "2022-10",
    "tipo": "ad_interim",
    "destra_nazionalista_al_governo": true,
-   "note": "Il blocco di centrosinistra (S, V, C, MP) ha vinto le elezioni del 13 settembre 2026 con 176 seggi su 349 contro i 173 dei partiti di Tidö; Kristersson si è dimesso il 17 settembre e resta in carica per gli affari correnti. Magdalena Andersson (S) ha restituito l'incarico il 13 ottobre per il veto incrociato tra Centerpartiet e Vänsterpartiet e il 15 ottobre il Riksdag ha bocciato la sua nomina (99 sì, 248 no), primo di quattro voti possibili prima di elezioni straordinarie. Il 19 ottobre il presidente del Riksdag ha affidato un mandato esplorativo alla leader del Centro Elisabeth Thand Ringqvist per un governo di centro (S-MP-C, con possibile apertura a KD e L), con rapporto entro il 26 ottobre. Il 26 ottobre Thand Ringqvist ha riferito che non c'è una maggioranza per un governo di centro per la distanza tra C e V e ha offerto di lasciar passare un monocolore socialdemocratico con una politica 'di centro'; il presidente del Riksdag consulterà i leader prima del prossimo incarico.",
-   "note_en": "The centre-left bloc (S, V, C, MP) won the election of 13 September 2026 with 176 of 349 seats against 173 for the Tidö parties; Kristersson resigned on 17 September and stays on as caretaker. Magdalena Andersson (S) handed back her mandate on 13 October because of the mutual veto between the Centre Party and the Left Party, and on 15 October the Riksdag rejected her nomination (99 yes, 248 no), the first of four possible votes before an extraordinary election. On 19 October the Speaker gave an exploratory mandate to Centre Party leader Elisabeth Thand Ringqvist for a centre government (S-MP-C, possibly opening to KD and L), reporting back by 26 October. On 26 October Thand Ringqvist reported that there is no majority for a centre government because of the gap between C and V and offered to let a Social Democratic single-party government through on a 'centrist' policy; the Speaker will consult the party leaders before the next mandate.",
-   "note_de": "Der Mitte-links-Block (S, V, C, MP) hat die Wahl vom 13. September 2026 mit 176 von 349 Sitzen gegen 173 der Tidö-Parteien gewonnen; Kristersson ist am 17. September zurückgetreten und bleibt geschäftsführend im Amt. Magdalena Andersson (S) hat den Auftrag am 13. Oktober wegen des gegenseitigen Vetos von Zentrumspartei und Linkspartei zurückgegeben, und am 15. Oktober hat der Reichstag ihre Nominierung abgelehnt (99 Ja, 248 Nein), die erste von vier möglichen Abstimmungen vor einer außerordentlichen Wahl. Am 19. Oktober hat der Reichstagspräsident der Zentrums-Vorsitzenden Elisabeth Thand Ringqvist einen Sondierungsauftrag für eine Regierung der Mitte (S-MP-C, mit möglicher Öffnung zu KD und L) erteilt, Bericht bis zum 26. Oktober. Am 26. Oktober berichtete Thand Ringqvist, dass es wegen des Abstands zwischen C und V keine Mehrheit für eine Regierung der Mitte gibt, und bot an, eine sozialdemokratische Alleinregierung mit 'Politik der Mitte' passieren zu lassen; der Reichstagspräsident konsultiert die Parteivorsitzenden vor dem nächsten Auftrag."
+   "note": "Il blocco di centrosinistra (S, V, C, MP) ha vinto le elezioni del 13 settembre 2026 con 176 seggi su 349 contro i 173 dei partiti di Tidö; Kristersson si è dimesso il 17 settembre e resta in carica per gli affari correnti. Magdalena Andersson (S) ha restituito l'incarico il 13 ottobre per il veto incrociato tra Centerpartiet e Vänsterpartiet e il 15 ottobre il Riksdag ha bocciato la sua nomina (99 sì, 248 no), primo di quattro voti possibili prima di elezioni straordinarie. Il 19 ottobre il presidente del Riksdag ha affidato un mandato esplorativo alla leader del Centro Elisabeth Thand Ringqvist per un governo di centro (S-MP-C, con possibile apertura a KD e L), con rapporto entro il 26 ottobre. Il 26 ottobre Thand Ringqvist ha riferito che non c'è una maggioranza per un governo di centro per la distanza tra C e V e ha offerto di lasciar passare un monocolore socialdemocratico con una politica 'di centro'. Il 29 ottobre il presidente del Riksdag Norlén ha comunque proposto Thand Ringqvist come premier di un governo di centro (C, S, KD, MP, L), ma il 3 novembre il Riksdag l'ha respinta con 25 sì e 324 no (a favore solo il Centro): sono stati usati due dei quattro voti disponibili prima di elezioni straordinarie. Ora Kristersson (M) ha un mandato esplorativo fino al 10 novembre.",
+   "note_en": "The centre-left bloc (S, V, C, MP) won the election of 13 September 2026 with 176 of 349 seats against 173 for the Tidö parties; Kristersson resigned on 17 September and stays on as caretaker. Magdalena Andersson (S) handed back her mandate on 13 October because of the mutual veto between the Centre Party and the Left Party, and on 15 October the Riksdag rejected her nomination (99 yes, 248 no), the first of four possible votes before an extraordinary election. On 19 October the Speaker gave an exploratory mandate to Centre Party leader Elisabeth Thand Ringqvist for a centre government (S-MP-C, possibly opening to KD and L), reporting back by 26 October. On 26 October Thand Ringqvist reported that there is no majority for a centre government because of the gap between C and V and offered to let a Social Democratic single-party government through on a 'centrist' policy. On 29 October Speaker Norlén nonetheless put Thand Ringqvist forward as prime minister of a centre government (C, S, KD, MP, L), but on 3 November the Riksdag rejected her by 25 votes to 324 (only the Centre Party in favour): two of the four votes available before an extraordinary election have now been used. Kristersson (M) now has an exploratory mandate until 10 November.",
+   "note_de": "Der Mitte-links-Block (S, V, C, MP) hat die Wahl vom 13. September 2026 mit 176 von 349 Sitzen gegen 173 der Tidö-Parteien gewonnen; Kristersson ist am 17. September zurückgetreten und bleibt geschäftsführend im Amt. Magdalena Andersson (S) hat den Auftrag am 13. Oktober wegen des gegenseitigen Vetos von Zentrumspartei und Linkspartei zurückgegeben, und am 15. Oktober hat der Reichstag ihre Nominierung abgelehnt (99 Ja, 248 Nein), die erste von vier möglichen Abstimmungen vor einer außerordentlichen Wahl. Am 19. Oktober hat der Reichstagspräsident der Zentrums-Vorsitzenden Elisabeth Thand Ringqvist einen Sondierungsauftrag für eine Regierung der Mitte (S-MP-C, mit möglicher Öffnung zu KD und L) erteilt, Bericht bis zum 26. Oktober. Am 26. Oktober berichtete Thand Ringqvist, dass es wegen des Abstands zwischen C und V keine Mehrheit für eine Regierung der Mitte gibt, und bot an, eine sozialdemokratische Alleinregierung mit 'Politik der Mitte' passieren zu lassen. Am 29. Oktober schlug Reichstagspräsident Norlén dennoch Thand Ringqvist als Ministerpräsidentin einer Regierung der Mitte (C, S, KD, MP, L) vor, doch am 3. November lehnte der Reichstag sie mit 25 zu 324 Stimmen ab (nur die Zentrumspartei dafür): Damit sind zwei der vier Abstimmungen vor einer außerordentlichen Wahl verbraucht. Nun hat Kristersson (M) einen Sondierungsauftrag bis zum 10. November."
   },
   "transizione": {
    "data": "2026-12",
-   "nota": "Formazione del nuovo governo dopo il voto di settembre 2026: fallito il sondaggio di Thand Ringqvist (C) per un governo di centro, si apre l'ipotesi di un monocolore S tollerato da C; restano tre voti sul premier prima di elezioni straordinarie",
-   "nota_en": "Formation of the new government after the September 2026 election: Thand Ringqvist's (C) exploratory talks for a centre government have failed, opening the option of an S single-party government tolerated by C; three prime-minister votes left before an extraordinary election",
-   "nota_de": "Regierungsbildung nach der Wahl vom September 2026: Die Sondierung von Thand Ringqvist (C) für eine Regierung der Mitte ist gescheitert, möglich ist nun eine von C tolerierte S-Alleinregierung; drei Abstimmungen über den Ministerpräsidenten bleiben vor einer außerordentlichen Wahl"
+   "nota": "Formazione del nuovo governo dopo il voto di settembre 2026: respinte Andersson (15 ottobre) e Thand Ringqvist (3 novembre, 25-324); mandato esplorativo a Kristersson fino al 10 novembre; restano due voti sul premier prima di elezioni straordinarie",
+   "nota_en": "Formation of the new government after the September 2026 election: Andersson (15 October) and Thand Ringqvist (3 November, 25-324) rejected; exploratory mandate for Kristersson until 10 November; two prime-minister votes left before an extraordinary election",
+   "nota_de": "Regierungsbildung nach der Wahl vom September 2026: Andersson (15. Oktober) und Thand Ringqvist (3. November, 25-324) abgelehnt; Sondierungsauftrag für Kristersson bis zum 10. November; zwei Abstimmungen über den Ministerpräsidenten bleiben vor einer außerordentlichen Wahl"
   },
   "ultime_elezioni": {
    "data": "2026-09",
    "risultati": [
     {
      "partito": "S",
-     "pct": 28.0,
+     "pct": 28,
      "famiglia": "centrosinistra"
     },
     {
@@ -2267,7 +2274,7 @@ window.PAESI = [
     },
     {
      "partito": "C",
-     "pct": 7.0,
+     "pct": 7,
      "famiglia": "centro"
     },
     {
@@ -2300,7 +2307,7 @@ window.PAESI = [
     },
     {
      "partito": "SD",
-     "pct": 18.0,
+     "pct": 18,
      "famiglia": "destra_nazionalista"
     },
     {
@@ -2331,7 +2338,7 @@ window.PAESI = [
    "partito": "Sverigedemokraterna (SD)",
    "leader": "Jimmie Åkesson",
    "gruppo_pe": "ECR",
-   "pct_sondaggio": 18.0,
+   "pct_sondaggio": 18,
    "pct_ultime_elezioni": 17.5,
    "trend": "stabile"
   },
@@ -2347,7 +2354,8 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
    "https://www.veriangroup.com/sv/news-and-insights/valjarbarometer-oktober-2026",
-   "https://www.altinget.se/artikel/thand-ringqvist-finns-ingen-majoritet-for-en-mittenregering"
+   "https://www.altinget.se/artikel/thand-ringqvist-finns-ingen-majoritet-for-en-mittenregering",
+   "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/3/nej-till-elisabeth-thand-ringqvist-c-som_cms6afacb7c-be00-432a-b75e-37e169872323sv/"
   ],
   "popolazione": 10.6,
   "ue": true,
@@ -2430,37 +2438,37 @@ window.PAESI = [
    "note_de": "Gesetzliche Frist: spätestens 23. März 2030."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "Voxmeter per Ritzau (19-25 ottobre 2026)",
+   "data": "2026-11",
+   "fonte": "Voxmeter per Ritzau (26 ottobre - 2 novembre 2026)",
    "partiti": [
     {
      "partito": "S",
-     "pct": 20.6,
+     "pct": 20.8,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "DF",
-     "pct": 14.8,
+     "pct": 13.3,
      "famiglia": "destra_nazionalista"
     },
     {
-     "partito": "SF",
-     "pct": 10.2,
-     "famiglia": "centrosinistra"
-    },
-    {
      "partito": "LA",
-     "pct": 9.7,
+     "pct": 10.2,
      "famiglia": "centrodestra"
     },
     {
      "partito": "K",
-     "pct": 9.2,
+     "pct": 9.8,
      "famiglia": "centrodestra"
     },
     {
+     "partito": "SF",
+     "pct": 9.4,
+     "famiglia": "centrosinistra"
+    },
+    {
      "partito": "Enhedslisten",
-     "pct": 7.6,
+     "pct": 8.5,
      "famiglia": "sinistra"
     },
     {
@@ -2469,16 +2477,16 @@ window.PAESI = [
      "famiglia": "centrodestra"
     }
    ],
-   "fonte_en": "Voxmeter for Ritzau (19-25 October 2026)",
-   "fonte_de": "Voxmeter für Ritzau (19.-25. Oktober 2026)"
+   "fonte_en": "Voxmeter for Ritzau (26 October - 2 November 2026)",
+   "fonte_de": "Voxmeter für Ritzau (26. Oktober - 2. November 2026)"
   },
   "destra_principale": {
    "partito": "Dansk Folkeparti (DF)",
    "leader": "Morten Messerschmidt",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 14.8,
+   "pct_sondaggio": 13.3,
    "pct_ultime_elezioni": 9.1,
-   "trend": "in_crescita"
+   "trend": "stabile"
   },
   "scenario": {
    "trend": "centrodestra",
@@ -2494,7 +2502,7 @@ window.PAESI = [
    "https://politpro.eu/en/denmark",
    "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Danish_general_election"
   ],
-  "popolazione": 6.0,
+  "popolazione": 6,
   "ue": true,
   "nome_en": "Denmark",
   "nome_de": "Dänemark"
@@ -2819,7 +2827,7 @@ window.PAESI = [
     },
     {
      "partito": "Sinn Féin",
-     "pct": 19.0,
+     "pct": 19,
      "famiglia": "sinistra"
     },
     {
@@ -2848,52 +2856,52 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "Red C / Business Post (fino al 21 ottobre 2026)",
+   "fonte": "Ireland Thinks / Sunday Independent (pubblicato 31 ottobre 2026)",
    "partiti": [
     {
      "partito": "Sinn Féin",
-     "pct": 22,
+     "pct": 21,
      "famiglia": "sinistra"
     },
     {
-     "partito": "FF",
-     "pct": 15,
+     "partito": "FG",
+     "pct": 18,
      "famiglia": "centrodestra"
     },
     {
-     "partito": "FG",
-     "pct": 15,
+     "partito": "FF",
+     "pct": 16,
      "famiglia": "centrodestra"
     },
     {
      "partito": "SocDem",
-     "pct": 9,
+     "pct": 11,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "Aontú",
-     "pct": 8.0,
+     "pct": 9,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Independent Ireland",
-     "pct": 8,
+     "pct": 7,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Labour",
-     "pct": 4.0,
+     "pct": 3,
      "famiglia": "centrosinistra"
     }
    ],
-   "fonte_en": "Red C / Business Post (to 21 October 2026)",
-   "fonte_de": "Red C / Business Post (bis 21. Oktober 2026)"
+   "fonte_en": "Ireland Thinks / Sunday Independent (published 31 October 2026)",
+   "fonte_de": "Ireland Thinks / Sunday Independent (veröffentlicht 31. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "Aontú",
    "leader": "Peadar Tóibín",
    "gruppo_pe": "n/a",
-   "pct_sondaggio": 8.0,
+   "pct_sondaggio": 9,
    "pct_ultime_elezioni": 3.9,
    "trend": "in_crescita"
   },
@@ -2936,9 +2944,9 @@ window.PAESI = [
    "dal": "2025-06",
    "tipo": "minoranza",
    "destra_nazionalista_al_governo": false,
-   "note": "Governo AD di minoranza (91 seggi su 230) in carica dal 5 giugno 2025 dopo le terze elezioni in tre anni. Montenegro esclude accordi con Chega; il socialista António José Seguro ha vinto le presidenziali di febbraio 2026 battendo André Ventura al ballottaggio (66,8%-33,2%). Il bilancio 2027 passerà grazie all'astensione annunciata dal PS (voto generale il 28 ottobre 2026, finale il 24 novembre); l'approvazione del governo è al 34% contro il 59% di disapprovazione (Pitagórica, 15 ottobre) e nel sondaggio Aximage del 6-7 ottobre Chega è per la prima volta primo con il 30,7%.",
-   "note_en": "AD minority government (91 of 230 seats) in office since 5 June 2025 after the third election in three years. Montenegro rules out deals with Chega; the socialist António José Seguro won the February 2026 presidential election, beating André Ventura in the run-off (66.8%-33.2%). The 2027 budget will pass thanks to the abstention announced by the PS (general vote on 28 October 2026, final vote on 24 November); approval of the government stands at 34% against 59% disapproval (Pitagórica, 15 October) and in the Aximage poll of 6-7 October Chega is first for the first time with 30.7%.",
-   "note_de": "AD-Minderheitsregierung (91 von 230 Sitzen) seit dem 5. Juni 2025 nach der dritten Wahl in drei Jahren. Montenegro schließt Abmachungen mit Chega aus; der Sozialist António José Seguro hat die Präsidentschaftswahl im Februar 2026 gewonnen und André Ventura in der Stichwahl geschlagen (66,8%-33,2%). Der Haushalt 2027 wird dank der angekündigten Enthaltung der PS durchkommen (Grundsatzabstimmung am 28. Oktober 2026, Schlussabstimmung am 24. November); die Zustimmung zur Regierung liegt bei 34% gegen 59% Ablehnung (Pitagórica, 15. Oktober), und in der Aximage-Umfrage vom 6.-7. Oktober liegt Chega mit 30,7% erstmals vorn."
+   "note": "Governo AD di minoranza (91 seggi su 230) in carica dal 5 giugno 2025 dopo le terze elezioni in tre anni. Montenegro esclude accordi con Chega; il socialista António José Seguro ha vinto le presidenziali di febbraio 2026 battendo André Ventura al ballottaggio (66,8%-33,2%). Il 28 ottobre 2026 il bilancio 2027 è passato in prima lettura con i voti di PSD e CDS-PP, l'astensione di PS, PAN e JPP e il voto contrario di Chega (voto finale il 24 novembre); l'approvazione del governo è al 34% contro il 59% di disapprovazione (Pitagórica, 15 ottobre) e nel sondaggio Aximage del 6-7 ottobre Chega è per la prima volta primo con il 30,7%.",
+   "note_en": "AD minority government (91 of 230 seats) in office since 5 June 2025 after the third election in three years. Montenegro rules out deals with Chega; the socialist António José Seguro won the February 2026 presidential election, beating André Ventura in the run-off (66.8%-33.2%). On 28 October 2026 the 2027 budget passed its general vote with the PSD and CDS-PP in favour, the PS, PAN and JPP abstaining and Chega against (final vote on 24 November); approval of the government stands at 34% against 59% disapproval (Pitagórica, 15 October) and in the Aximage poll of 6-7 October Chega is first for the first time with 30.7%.",
+   "note_de": "AD-Minderheitsregierung (91 von 230 Sitzen) seit dem 5. Juni 2025 nach der dritten Wahl in drei Jahren. Montenegro schließt Abmachungen mit Chega aus; der Sozialist António José Seguro hat die Präsidentschaftswahl im Februar 2026 gewonnen und André Ventura in der Stichwahl geschlagen (66,8%-33,2%). Am 28. Oktober 2026 passierte der Haushalt 2027 die Grundsatzabstimmung mit den Stimmen von PSD und CDS-PP, bei Enthaltung von PS, PAN und JPP und gegen die Stimmen von Chega (Schlussabstimmung am 24. November); die Zustimmung zur Regierung liegt bei 34% gegen 59% Ablehnung (Pitagórica, 15. Oktober), und in der Aximage-Umfrage vom 6.-7. Oktober liegt Chega mit 30,7% erstmals vorn."
   },
   "ultime_elezioni": {
    "data": "2025-05",
@@ -2983,50 +2991,50 @@ window.PAESI = [
    "note_de": "Gesetzliche Frist: spätestens 14. Oktober 2029, vorbehaltlich einer vorzeitigen Auflösung (in Portugal häufig)."
   },
   "sondaggi": {
-   "data": "2026-10",
-   "fonte": "PolitPro, media ponderata (15 ott 2026)",
+   "data": "2026-11",
+   "fonte": "PolitPro, media ponderata (3 nov 2026)",
    "partiti": [
     {
      "partito": "PS",
-     "pct": 28.1,
+     "pct": 28.4,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "Chega",
-     "pct": 28.0,
+     "pct": 26.6,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "AD",
-     "pct": 23.3,
+     "pct": 23.2,
      "famiglia": "centrodestra"
     },
     {
      "partito": "IL",
-     "pct": 6.6,
+     "pct": 5.5,
      "famiglia": "centro"
     },
     {
      "partito": "Livre",
-     "pct": 3.2,
+     "pct": 4.1,
      "famiglia": "sinistra"
     },
     {
      "partito": "CDU",
-     "pct": 2.0,
+     "pct": 3.1,
      "famiglia": "sinistra"
     }
    ],
-   "fonte_en": "PolitPro, weighted average (15 Oct 2026)",
-   "fonte_de": "PolitPro, gewichteter Durchschnitt (15. Okt. 2026)"
+   "fonte_en": "PolitPro, weighted average (3 Nov 2026)",
+   "fonte_de": "PolitPro, gewichteter Durchschnitt (3. Nov. 2026)"
   },
   "destra_principale": {
    "partito": "Chega",
    "leader": "André Ventura",
    "gruppo_pe": "PfE",
-   "pct_sondaggio": 28.0,
+   "pct_sondaggio": 26.6,
    "pct_ultime_elezioni": 22.8,
-   "trend": "in_crescita"
+   "trend": "stabile"
   },
   "scenario": {
    "trend": "destra_nazionalista",
@@ -3038,7 +3046,8 @@ window.PAESI = [
   },
   "fonti": [
    "https://en.wikipedia.org/wiki/Next_Portuguese_legislative_election",
-   "https://politpro.eu/en/portugal"
+   "https://politpro.eu/en/portugal",
+   "https://www.rtp.pt/noticias/politica/oe2027-foi-aprovado-na-generalidade-com-votos-do-psd-e-cds-ps-abstem-se_e1774900"
   ],
   "anticipate": {
    "data": "2028-03",
@@ -3116,52 +3125,52 @@ window.PAESI = [
   },
   "sondaggi": {
    "data": "2026-10",
-   "fonte": "Pulse per Skai (17-20 ottobre 2026)",
+   "fonte": "Interview per Politic (22-25 ottobre 2026)",
    "partiti": [
     {
      "partito": "ND",
-     "pct": 30,
+     "pct": 30.1,
      "famiglia": "centrodestra"
     },
     {
      "partito": "ELAS (Tsipras)",
-     "pct": 16.5,
+     "pct": 15.4,
      "famiglia": "sinistra"
     },
     {
      "partito": "PASOK",
-     "pct": 13,
+     "pct": 14.3,
      "famiglia": "centrosinistra"
     },
     {
      "partito": "Elliniki Lysi",
-     "pct": 7.5,
+     "pct": 7.4,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "KKE",
-     "pct": 6.5,
-     "famiglia": "sinistra"
-    },
-    {
-     "partito": "Plefsi Eleftherias",
-     "pct": 5.5,
+     "pct": 5.9,
      "famiglia": "sinistra"
     },
     {
      "partito": "Elpida (Karystianou)",
-     "pct": 4,
+     "pct": 4.2,
      "famiglia": "centro"
+    },
+    {
+     "partito": "MeRA25",
+     "pct": 3.5,
+     "famiglia": "sinistra"
     }
    ],
-   "fonte_en": "Pulse for Skai (17-20 October 2026)",
-   "fonte_de": "Pulse für Skai (17.-20. Oktober 2026)"
+   "fonte_en": "Interview for Politic (22-25 October 2026)",
+   "fonte_de": "Interview für Politic (22.-25. Oktober 2026)"
   },
   "destra_principale": {
    "partito": "Elliniki Lysi",
    "leader": "Kyriakos Velopoulos",
    "gruppo_pe": "ECR",
-   "pct_sondaggio": 7.5,
+   "pct_sondaggio": 7.4,
    "pct_ultime_elezioni": 4.4,
    "trend": "stabile"
   },
@@ -3212,9 +3221,9 @@ window.PAESI = [
    "dal": "2025-04",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": true,
-   "note": "Governo di concordanza permanente a sette membri (formula 2-2-2-1 dal 2008). La presidenza ruota ogni anno: nel 2026 spetta a Guy Parmelin dell'UDC, che è il primo partito con 62 seggi al Consiglio nazionale. Nessun partito 'guida' l'esecutivo. Parmelin ha annunciato a inizio ottobre 2026 le dimissioni dal Consiglio federale per fine anno: l'Assemblea federale eleggerà il successore il 9 dicembre 2026; alla chiusura delle candidature UDC (23 ottobre) sono in corsa tra gli altri Céline Amaudruz, Marco Chiesa, Pierre Alain Schnegg, Rémy Wyssmann e Jean-Pierre Gallati, e il gruppo parlamentare sceglierà il ticket il 20 novembre; la formula 2-2-2-1 non è in discussione.",
-   "note_en": "Permanent seven-member consensus government (2-2-2-1 formula since 2008). The presidency rotates every year: in 2026 it falls to Guy Parmelin of the SVP, the largest party with 62 seats in the National Council. No party 'leads' the executive. In early October 2026 Parmelin announced his resignation from the Federal Council at the end of the year: the Federal Assembly will elect his successor on 9 December 2026; when SVP nominations closed (23 October) the contenders included Céline Amaudruz, Marco Chiesa, Pierre Alain Schnegg, Rémy Wyssmann and Jean-Pierre Gallati, and the parliamentary group will choose its ticket on 20 November; the 2-2-2-1 formula is not in question.",
-   "note_de": "Dauerhafte Konkordanzregierung mit sieben Mitgliedern (Zauberformel 2-2-2-1 seit 2008). Das Präsidium wechselt jährlich: 2026 hat es Guy Parmelin von der SVP inne, der stärksten Partei mit 62 Sitzen im Nationalrat. Keine Partei 'führt' die Exekutive. Parmelin hat Anfang Oktober 2026 seinen Rücktritt aus dem Bundesrat auf Jahresende angekündigt: Die Bundesversammlung wählt die Nachfolge am 9. Dezember 2026; bei Ablauf der SVP-Kandidaturfrist (23. Oktober) bewerben sich unter anderen Céline Amaudruz, Marco Chiesa, Pierre Alain Schnegg, Rémy Wyssmann und Jean-Pierre Gallati, die Fraktion bestimmt ihr Ticket am 20. November; die Formel 2-2-2-1 steht nicht zur Debatte."
+   "note": "Governo di concordanza permanente a sette membri (formula 2-2-2-1 dal 2008). La presidenza ruota ogni anno: nel 2026 spetta a Guy Parmelin dell'UDC, che è il primo partito con 62 seggi al Consiglio nazionale. Nessun partito 'guida' l'esecutivo. Parmelin ha annunciato a inizio ottobre 2026 le dimissioni dal Consiglio federale per fine anno: l'Assemblea federale eleggerà il successore il 9 dicembre 2026; le candidature UDC sono otto (Céline Amaudruz, Marco Chiesa, Pierre Alain Schnegg, Rémy Wyssmann, Jean-Pierre Gallati, i vallesani Michael Graber e Franz Ruppen e Thomas Aeschi, ancora indeciso), la commissione di selezione presieduta da Caspar Baader le audisce fino al 13 novembre e il gruppo parlamentare sceglierà il ticket il 20 novembre; la formula 2-2-2-1 non è in discussione.",
+   "note_en": "Permanent seven-member consensus government (2-2-2-1 formula since 2008). The presidency rotates every year: in 2026 it falls to Guy Parmelin of the SVP, the largest party with 62 seats in the National Council. No party 'leads' the executive. In early October 2026 Parmelin announced his resignation from the Federal Council at the end of the year: the Federal Assembly will elect his successor on 9 December 2026; there are eight SVP candidacies (Céline Amaudruz, Marco Chiesa, Pierre Alain Schnegg, Rémy Wyssmann, Jean-Pierre Gallati, the Valais pair Michael Graber and Franz Ruppen, and Thomas Aeschi, still undecided), the selection committee chaired by Caspar Baader is holding hearings until 13 November and the parliamentary group will choose its ticket on 20 November; the 2-2-2-1 formula is not in question.",
+   "note_de": "Dauerhafte Konkordanzregierung mit sieben Mitgliedern (Zauberformel 2-2-2-1 seit 2008). Das Präsidium wechselt jährlich: 2026 hat es Guy Parmelin von der SVP inne, der stärksten Partei mit 62 Sitzen im Nationalrat. Keine Partei 'führt' die Exekutive. Parmelin hat Anfang Oktober 2026 seinen Rücktritt aus dem Bundesrat auf Jahresende angekündigt: Die Bundesversammlung wählt die Nachfolge am 9. Dezember 2026; bei der SVP gibt es acht Kandidaturen (Céline Amaudruz, Marco Chiesa, Pierre Alain Schnegg, Rémy Wyssmann, Jean-Pierre Gallati, die Walliser Michael Graber und Franz Ruppen sowie der noch unentschlossene Thomas Aeschi), die Findungskommission unter Caspar Baader hört sie bis zum 13. November an, die Fraktion bestimmt ihr Ticket am 20. November; die Formel 2-2-2-1 steht nicht zur Debatte."
   },
   "ultime_elezioni": {
    "data": "2023-10",
@@ -3319,9 +3328,10 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/2023_Swiss_federal_election",
    "https://www.srf.ch/news/schweiz/zwei-jahre-vor-den-wahlen-wahlbarometer-zeigt-svp-mit-historischem-hoch-liberale-im-tief-1",
-   "https://www.srf.ch/news/schweiz/nachfolge-von-guy-parmelin-bundesratswahl-marco-chiesa-und-pierre-alain-schnegg-kandidieren"
+   "https://www.srf.ch/news/schweiz/nachfolge-von-guy-parmelin-bundesratswahl-marco-chiesa-und-pierre-alain-schnegg-kandidieren",
+   "https://www.bluewin.ch/en/news/switzerland/everyone-against-amaudruz-the-svp-power-struggle-in-5-points-li.3654308"
   ],
-  "popolazione": 9.0,
+  "popolazione": 9,
   "ue": false,
   "nome_en": "Switzerland",
   "nome_de": "Schweiz"
@@ -3493,9 +3503,9 @@ window.PAESI = [
    "dal": "2026-05",
    "tipo": "maggioranza",
    "destra_nazionalista_al_governo": true,
-   "note": "Governo nato il 28/5/2026 dopo la caduta di Siliņa (JV). Alle elezioni del 3/10/2026 AS ha stravinto: risultati confermati dalla commissione elettorale il 16 ottobre con 41 seggi ad AS, 17 a LPV, 15 a SV-AJ, 10 a NA, 10 ai Progresīvie e 7 a JV, mentre ZZS resta fuori dalla Saeima per la prima volta in 24 anni. Il presidente Rinkēvičs ha incaricato Kulbergs il 6/10; AS esclude coalizioni con LPV e Progresīvie e ha respinto l'offerta di appoggio esterno di Šlesers (LPV); i primi colloqui formali con NA e JV sono fissati per il 28 ottobre, con l'obiettivo di un governo AS-NA-JV (58 seggi) entro il 18 novembre.",
-   "note_en": "Government formed on 28/5/2026 after the fall of Siliņa (JV). At the election of 3/10/2026 AS won by a landslide: results confirmed by the electoral commission on 16 October with 41 seats for AS, 17 for LPV, 15 for SV-AJ, 10 for NA, 10 for the Progressives and 7 for JV, while ZZS is out of the Saeima for the first time in 24 years. President Rinkēvičs tasked Kulbergs on 6/10; AS rules out coalitions with LPV and the Progressives and has rejected Šlesers' (LPV) offer of external support; the first formal talks with NA and JV are set for 28 October, aiming at an AS-NA-JV government (58 seats) by 18 November.",
-   "note_de": "Regierung gebildet am 28.5.2026 nach dem Sturz von Siliņa (JV). Bei der Wahl vom 3.10.2026 hat AS haushoch gewonnen: Die Wahlkommission hat die Ergebnisse am 16. Oktober bestätigt, mit 41 Sitzen für AS, 17 für LPV, 15 für SV-AJ, 10 für NA, 10 für die Progressiven und 7 für JV, während ZZS erstmals seit 24 Jahren nicht mehr in der Saeima vertreten ist. Präsident Rinkēvičs hat Kulbergs am 6.10. mit der Regierungsbildung beauftragt; AS schließt Koalitionen mit LPV und den Progressiven aus und hat das Angebot externer Unterstützung von Šlesers (LPV) abgelehnt; die ersten formellen Gespräche mit NA und JV sind für den 28. Oktober angesetzt, mit dem Ziel einer Regierung AS-NA-JV (58 Sitze) bis zum 18. November."
+   "note": "Governo nato il 28/5/2026 dopo la caduta di Siliņa (JV). Alle elezioni del 3/10/2026 AS ha stravinto: risultati confermati dalla commissione elettorale il 16 ottobre con 41 seggi ad AS, 17 a LPV, 15 a SV-AJ, 10 a NA, 10 ai Progresīvie e 7 a JV, mentre ZZS resta fuori dalla Saeima per la prima volta in 24 anni. Il presidente Rinkēvičs ha incaricato Kulbergs il 6/10; AS esclude coalizioni con LPV e Progresīvie e ha respinto l'offerta di appoggio esterno di Šlesers (LPV); il 28 ottobre i primi colloqui formali con NA e JV hanno trovato un 'consenso di principio' su riforma della pubblica amministrazione e finanze pubbliche, senza ancora ripartire i ministeri. Kulbergs ha poi incontrato anche i Progresīvie e LPV, il cui leader Šlesers ha rinnovato l'offerta dei 17 voti del partito a un governo di 'professionisti' anche senza ministri; Kulbergs non esclude un governo di minoranza e per ora non c'è accordo.",
+   "note_en": "Government formed on 28/5/2026 after the fall of Siliņa (JV). At the election of 3/10/2026 AS won by a landslide: results confirmed by the electoral commission on 16 October with 41 seats for AS, 17 for LPV, 15 for SV-AJ, 10 for NA, 10 for the Progressives and 7 for JV, while ZZS is out of the Saeima for the first time in 24 years. President Rinkēvičs tasked Kulbergs on 6/10; AS rules out coalitions with LPV and the Progressives and has rejected Šlesers' (LPV) offer of external support; on 28 October the first formal talks with NA and JV reached a 'conceptual consensus' on public administration reform and public finances, without yet sharing out ministries. Kulbergs then also met the Progressives and LPV, whose leader Šlesers renewed his offer of the party's 17 votes for a 'government of professionals' even without ministers; Kulbergs does not rule out a minority government and there is no agreement yet.",
+   "note_de": "Regierung gebildet am 28.5.2026 nach dem Sturz von Siliņa (JV). Bei der Wahl vom 3.10.2026 hat AS haushoch gewonnen: Die Wahlkommission hat die Ergebnisse am 16. Oktober bestätigt, mit 41 Sitzen für AS, 17 für LPV, 15 für SV-AJ, 10 für NA, 10 für die Progressiven und 7 für JV, während ZZS erstmals seit 24 Jahren nicht mehr in der Saeima vertreten ist. Präsident Rinkēvičs hat Kulbergs am 6.10. mit der Regierungsbildung beauftragt; AS schließt Koalitionen mit LPV und den Progressiven aus und hat das Angebot externer Unterstützung von Šlesers (LPV) abgelehnt; am 28. Oktober erzielten die ersten formellen Gespräche mit NA und JV einen 'grundsätzlichen Konsens' über Verwaltungsreform und Staatsfinanzen, ohne die Ministerien schon zu verteilen. Kulbergs traf danach auch die Progressiven und LPV, deren Chef Šlesers sein Angebot der 17 Stimmen der Partei für eine 'Regierung der Fachleute' auch ohne Minister erneuerte; Kulbergs schließt eine Minderheitsregierung nicht aus, eine Einigung gibt es noch nicht."
   },
   "ultime_elezioni": {
    "data": "2026-10",
@@ -3517,12 +3527,12 @@ window.PAESI = [
     },
     {
      "partito": "NA",
-     "pct": 9.0,
+     "pct": 9,
      "famiglia": "destra_nazionalista"
     },
     {
      "partito": "Progresīvie",
-     "pct": 8.0,
+     "pct": 8,
      "famiglia": "centrosinistra"
     },
     {
@@ -3604,7 +3614,8 @@ window.PAESI = [
   "fonti": [
    "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election",
    "https://eng.lsm.lv/article/politics/politics/06.10.2026-president-asks-kulbergs-to-form-next-latvian-government.a666382/",
-   "https://politpro.eu/en/latvia"
+   "https://politpro.eu/en/latvia",
+   "https://diena.lv/raksts/latvija/politika/kulbergs-valdibas-veidosanas-sarunas-turpinas-ar-lpv"
   ],
   "popolazione": 1.9,
   "ue": true,
